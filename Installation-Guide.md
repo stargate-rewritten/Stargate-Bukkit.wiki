@@ -25,7 +25,7 @@ For a list of [permission nodes](https://luckperms.net/wiki/Usage#permission) yo
 By default, StarGate will use a `sqlite` (.db) file to store its data.<br>
 If you are using bungee, such a file can support cross-server gates using a simplified protocol (`u`).
 
-If you would like to make use of complex gates, you will need a relational database.<br>
+If you would like to make use of more complicated cross-server gates (`i`), you will need a relational database.<br>
 For more information about setting up such a database, see this guide on [installing](https://dev.mysql.com/doc/refman/5.7/en/installing.html) and [using](https://dev.mysql.com/doc/refman/5.7/en/tutorial.html) mysql.
 
 
