@@ -126,7 +126,7 @@ Gates frames are not limited to the `X` character; in fact, any letter can be us
 Furthermore, the control surface does not need to be the same as any of the frame materials.
 
 #### Material Arrays
-Valid materials and/or tags can be stringed together through the use of commas.
+Valid materials and/or tags can be stringed together through the use of commas.<br>
 In such cases, any material included within the list (or within a tag included in the list) is considered valid.
 
 For example, see the visualization provided below:
