@@ -73,7 +73,7 @@ By default, portals do not function properly when waterlogged (built underwater)
 Whenever the iris material (portal-closed) is `WATER`, the gate is treated as an Underwater gate.<br>
 Underwater gates are functionally similar to normal gates, but can only be constructed underwater.
 
-Underwater portals activator materials (heretofore buttons) will be replaced with wall coral.<br>
+Underwater portal activator materials (heretofore buttons) will be replaced with wall coral.<br>
 Their functionality remains the same insofar as they must be right clicked to activate.
 #### Visualization
 ![Underwater Gate](https://i.imgur.com/xo2wBWG.png)
