@@ -97,7 +97,7 @@ Gates are not limited to the shape of a standard nether portal; in fact, they ca
 In this case, a simple 5x5 square has been used as a gate.
 #### Tags as a material.
 In addition to [material enumerations](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) (such as OBSIDIAN), SG can also handle [tags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Tag.html) (such as WOOL).<br>
-All tags must be prefaced with a hashtag (#), as in `#WOOL`).
+All tags must be prefaced with a hashtag (#), as in `#WOOL`.
 
 Any block that is included within the tag can be used to construct the portal.<br>
 For example, see the visualization provided below:
