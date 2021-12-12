@@ -1,6 +1,6 @@
 [Home](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki)
 # For Admins
-* Installation Guide
+* [Installation Guide](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Installation-Guide)
 * [Configuration Guide](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide)
 * Permissions List
 * Custom Gates & Gatepacks
