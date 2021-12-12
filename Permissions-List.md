@@ -1,8 +1,8 @@
 The below are permission nodes; for more information, see [this](https://luckperms.net/wiki/Usage#permission).
 
 # Permission Presets
-These presets represent groupings of permission nodes, and should satisfy most use cases.<br>
-For a list of all possible nodes, see this [link](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/completeRefactor/src/main/resources/plugin.yml#L14-L224).
+The presets provided below are groupings of permission nodes that should satisfy most use cases.<br>
+If you require a full list of all possible permission nodes, see this [link](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/completeRefactor/src/main/resources/plugin.yml#L14-L224).
 
 ## `sg.preset.user`
 **This preset is intended to be given to players who will be using -- but not making -- stargates.**<br>
