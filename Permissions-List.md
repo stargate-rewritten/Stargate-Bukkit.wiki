@@ -27,7 +27,7 @@ Users with this node are able to create new portals on the main terminal network
 ## `sg.preset.builder` (inherits gatemaker)
 **This preset is intended to be given to any staff who will be involved in making advanced stargates for server usage.**<br>
 Users with this node will be able to create gates on the default (central) network.<br>
-They will also be given access to the a, b, n, s, u, i, and v flags.
+They will also be given access to the `a`, `b`, `n`, `s`, `u`, `i`, and `v` flags.
 
 ## `sg.preset.moderator` (inherits builder)
 **This preset is intended to be given to staff who will be moderating stargate usage amongst players.**<br>
