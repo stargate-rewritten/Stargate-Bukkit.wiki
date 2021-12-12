@@ -15,7 +15,7 @@ Having said that, we also support several other platforms; downloads for them ca
 [Pre-Alpha](https://en.wiktionary.org/wiki/pre-alpha_version)|`N/A`|[Pocketmine-MP](http://www.pocketmine.net/)|Link
 
 ### Setup
-After installing the plugin restart your server; a config.yml file will appear in the "Stargate" folder of your plugins directory.<br>
+Restart your server after installing the plugin; a config.yml file will appear in the "Stargate" folder of your plugins directory.<br>
 The default settings and permissions should suffice for most basic use-cases.
 
 For more information about configuring stargate, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide#configyml).
