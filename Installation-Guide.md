@@ -28,10 +28,6 @@ If you are using bungee, such a file can support cross-server gates using a simp
 If you would like to make use of more complicated cross-server gates (`i`), you will need a relational database.<br>
 For more information about setting up such a database, see this guide on [installing](https://dev.mysql.com/doc/refman/5.7/en/installing.html) and [using](https://dev.mysql.com/doc/refman/5.7/en/tutorial.html) mysql.
 
-
-### Permissions
-In addition to the configuration mentioned above, 
-
 ## Add-ons
 Several developers have made some add-ons to expand stargate's functionality; you can install them as you would any other plugin.<br>
 Most SG add-ons will create a `sg_addonName.yml` file in your StarGate folder, which you can use to configure their additional features.
