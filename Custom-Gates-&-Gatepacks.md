@@ -47,7 +47,7 @@ Note the presence of two types of special blocks: `.` and `*`.<br>
 These blocks are contained within the portal's *aperture* (i.e. the space in the middle of the frame).<br>
 Depending on the portal's state, they will be replaced with either the iris (portal-closed) or traversable (portal-open) material.
 
-A `.` is used to represent a normal aperture block; a `*` is used to represent the aperture block from which a players will be teleported out from when they use the portal.
+A `.` is used to represent a normal aperture block; a `*` is used to represent the aperture block from which players will be teleported out from when they exit the portal.
 
 #### Visualization
 As such, per the above, a constructed `nether.gate` portal looks like this:<br>
