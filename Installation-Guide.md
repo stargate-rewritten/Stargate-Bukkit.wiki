@@ -19,7 +19,7 @@ Restart your server after installing the plugin; a config.yml file will appear i
 The default settings and permissions should suffice for most basic use-cases.
 
 For more information about configuring stargate, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide#configyml).<br>
-For a list of [permission nodes](https://luckperms.net/wiki/Usage#permission) you can use to control which features users have access to, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions_List).
+For a list of [permission nodes](https://luckperms.net/wiki/Usage#permission) you can use to control which features users have access to, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List).
 
 ### Databases
 By default, StarGate will use a `sqlite` (.db) file to store its data.<br>
@@ -60,4 +60,4 @@ Untested|[Pie_Flavour's Sponge Port]()
 Partial (Settings Only)|[Dinnerbone's Original Stargate for Hmod](https://github.com/stargate-bukkit/Stargate-Hmod)
 
 Note that your old permissions (`stargate.<>`) will be handled wherever possible.<br>
-Having said that, we suggest upgrading to the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions_List)).
+Having said that, we suggest upgrading to the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)).
