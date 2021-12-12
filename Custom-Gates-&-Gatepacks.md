@@ -144,4 +144,4 @@ To install a gate pack, simply download the applicable zip from the list below a
 :---|:---|:---
 SlabSuite|The LockedCraft Legacy Organisation|[Link](https://github.com/the-lockedcraft-legacy-organization/LockedCraft-Portal-Collection/releases/tag/3.0)
 
-> Want to submit a gatepack to the community? Upload your gates to a [github repo](https://github.com/new), link to it on the [stargate discord](https://discord.gg/mTaHuK6BVa), and ping the core devs!
+> Want to submit a gatepack to the community? <br>Upload your gates to a [github repo](https://github.com/new), link to it on the [stargate discord](https://discord.gg/mTaHuK6BVa), and ping the core devs!
