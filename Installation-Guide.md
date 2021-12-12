@@ -58,3 +58,6 @@ Full|[Drakia's Original Port](https://github.com/TheDgtl/Stargate-Bukkit)
 Untested|[The Entire Drakia Ecosystem](https://github.com/stargate-bukkit/Stargate-Bukkit/network/members)
 Untested|[Pie_Flavour's Sponge Port]()
 Partial (Settings Only)|[Dinnerbone's Original Stargate for Hmod](https://github.com/stargate-bukkit/Stargate-Hmod)
+
+Note that your old permissions (`stargate.<>`) will be handled wherever possible.<br>
+Having said that, we suggest upgrading to the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions_List)).
