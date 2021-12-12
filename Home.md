@@ -12,19 +12,3 @@ Stargate's interface is integrated within gameplay; players can create, use, and
 **Configurable**|**Expandable**|**Customizable**
 :----------------------------------:|:----------------------------------:|:----------------------------------:
 Stargate has a comprehensive and intuitive config, highly granular permissions, and multi-language support!|The StarGate community has developed an ecosystem of [add-ons](https://github.com/search?q=topic%3Aaddon+org%3Astargate-bukkit+fork%3Atrue), which collectively add integration and design-philosophy expansions to the plugin.|Stargate supports numerous customizations; from sign formatting to gate designs, all user-facing details can be modified!
-
-## Documentation
-### For Admins
-* Configuration Guide
-* Permissions List
-* Making Custom Gate Designs
-* Creating/Using Gatepacks
-* Localization (Message Customization)
-### For Users
-* Key Concepts
-* Making Portals
-* Portal Types (Flags)
-### For Developers
-* Javadocs
-* API Documentation
-* Submitting an Add-on
