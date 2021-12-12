@@ -1,6 +1,6 @@
 # First-time installations
 ## Core Plugin
-Modern versions of SG are designed to be as intuitive as possible; simply drag and drop a Stargate `.jar` into your plugins folder.<br>
+Modern SG releases are designed to be as intuitive as possible; simply drag and drop a Stargate `.jar` into your plugins folder.<br>
 **Our flagship edition of Stargate is available for the Bukkit/Spigot/Paper ecosystem; downloads for it can be found [here](https://www.spigotmc.org/resources/stargate.87978/history).**
 
 Having said that, we also support several other platforms; downloads for them can be found below:
