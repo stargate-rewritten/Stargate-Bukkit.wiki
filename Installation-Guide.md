@@ -18,7 +18,7 @@ Having said that, we also support several other platforms; downloads for them ca
 Restart your server after installing the plugin; a config.yml file will appear in the "Stargate" folder of your plugins directory.<br>
 The default settings and permissions should suffice for most basic use-cases.
 
-For more information about configuring stargate, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide#configyml).
+For more information about configuring stargate, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide#configyml).<br>
 For a list of [permission nodes](https://luckperms.net/wiki/Usage#permission) you can use to control which features users have access to, see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions_List).
 
 ### Databases
