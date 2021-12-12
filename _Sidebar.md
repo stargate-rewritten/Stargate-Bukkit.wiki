@@ -4,7 +4,6 @@
 * [Configuration Guide](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide)
 * [Permissions List](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)
 * [Custom Gates & Gatepacks](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Custom-Gates-&-Gatepacks)
-* Translations & Messages
 # For Users
 * Using Portals
 * Creating Portals
