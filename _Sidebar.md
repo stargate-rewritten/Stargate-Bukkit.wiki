@@ -1,3 +1,4 @@
+[Home](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki)
 # For Admins
 * [Configuration Guide](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide)
 * Permissions List
