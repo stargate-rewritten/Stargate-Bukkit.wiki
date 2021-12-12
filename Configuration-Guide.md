@@ -4,7 +4,7 @@ Stargate can be configured through three files:
 The `config.yml` file can be found by default in the Stargate folder; a copy of it can also be found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/completeRefactor/src/main/resources/config.yml).<br>
 
 **This file is intended to be of use to all administrators, and as such, it has been thoroughly commented for ease-of-use.**<br>
-**For settings that can be especially complex, the following information is provided in addition to the comments aforementioned**. 
+**For settings that can be especially complex, the below info can be used in addition to the comments mentioned above**. 
 
 ### checkPortalValidity
 On startup, stargate iterates through its databases to determine that all portals listed are still present and valid.<br>
