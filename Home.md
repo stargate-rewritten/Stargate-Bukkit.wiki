@@ -1,4 +1,3 @@
-# Stargate-Bukkit
 ## Background
 Stargate-Bukkit is the original MineCraft portal plugin; it existed for as long as MineCraft server modding has been feasible!
 
