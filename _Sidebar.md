@@ -1,15 +1,15 @@
 [Home](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki)
 # For Admins
+* Installation Guide
 * [Configuration Guide](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Configuration-Guide)
 * Permissions List
-* Making Custom Gate Designs
-* Creating/Using Gatepacks
-* Localization (Message Customization)
+* Custom Gates & Gatepacks
+* Translations & Messages
 # For Users
-* Key Concepts
-* Making Portals
+* Using Portals
+* Creating Portals
 * Portal Types (Flags)
 # For Developers
 * Javadocs
-* API Documentation
-* Submitting an Add-on
+* Stargate API
+* Submitting Add-ons
