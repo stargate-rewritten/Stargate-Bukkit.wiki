@@ -3,53 +3,45 @@ Text
 ## [B]ackwards
 Text
 ## [C]ountdown
-`⚠️ Not Implemented`
+`🧩 Add-on` `⛔ Not Implemented`
+## Self [D]estruct
+`🧩 Add-on` `⛔ Not Implemented` 
+## [E]lectrified
+`🧩 Add-on` `⛔ Not Implemented`
+## [F]ree
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## [G]enerate
+`🧩 Add-on` `⛔ Not Implemented`
+## [H]idden
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## [I]nterserver
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## J
+`🟢 Unused`
+## K
+`🟢 Unused`
+## [L]ectern
+`🧩 Add-on` `⛔ Not Implemented`
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## M
+`🟢 Unused`
+## [N]o Network
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## T[O]ggle
+`⛔ Not Implemented`
+## [P]rivate
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## [Q]uiet
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## [R]andom
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## Force-[S]hown
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## [T]erminal
+`⛔ Not Implemented`
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
+## Legacy B[U]ngee 
+`⚠️ Deprecated`
 Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
-## [C]ountdown
-`⚠️ Not Implemented`
-Text
+## In[V]isible
+`🧩 Add-on` `⛔ Not Implemented`
