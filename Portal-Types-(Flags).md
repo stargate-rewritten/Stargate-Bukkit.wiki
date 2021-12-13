@@ -17,7 +17,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 ## [E]lectrified
 `🧩 Add-on` `⛔ Not Implemented`
 ## [F]ree
-By default, players using Free gates are not charged the `usageCost` specified in the config.
+By default, players using Free gates will not be charged the `usageCost` specified in the config.
 
 Generally, free gates are used for server utilities.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
