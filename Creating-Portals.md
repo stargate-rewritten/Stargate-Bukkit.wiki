@@ -6,7 +6,7 @@ Next, place a sign (made of any material) on the remaining *control surface*. SG
 <img src="https://i.imgur.com/XFEPjkn.png" alt="sign placement" width=60% />
 
 # Sign Contents
-All stargates except for `U` gates (see this) are formatted in a manner that roughly corresponds to the following:
+All stargates except for `U` gates (see [this](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Portal-Types-(Flags)#legacy-bungee)) are formatted in a manner that roughly corresponds to the following:
 ```
 1. This Portal's Name
 2. Destination Name
