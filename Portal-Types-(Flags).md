@@ -64,7 +64,7 @@ By default, they are available to users with the `sg.preset.gatemaker` node.
 Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
 When a user enters a random gate, the gate will choose a random gate on its network to teleport said user to.
 
-Generally, always-on gates are used in server spawns (similar to a RTP system), build showcases, and minigames.<br>
+Generally, random gates are used for RTP systems, build showcases, and minigames.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## Force-[S]hown
 `⚠️ Deprecated`<br>
