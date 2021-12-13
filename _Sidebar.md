@@ -5,6 +5,7 @@
 * [Permissions List](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)
 * [Custom Gates & Gatepacks](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Custom-Gates-&-Gatepacks)
 # For Users
+* [SG Terminology](https://crowdin.com/resources#glossaries/273055)
 * [Creating Portals](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Creating-Portals)
 * [Portal Types (Flags)](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Portal-Types-(Flags))
 # For Developers
