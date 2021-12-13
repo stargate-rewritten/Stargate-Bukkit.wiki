@@ -6,7 +6,7 @@
 * [Custom Gates & Gatepacks](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Custom-Gates-&-Gatepacks)
 # For Users
 * [Creating Portals](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Creating-Portals)
-* Portal Types (Flags)
+* [Portal Types (Flags)](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Portal-Types-(Flags))
 # For Developers
 * Javadocs
 * Stargate API
