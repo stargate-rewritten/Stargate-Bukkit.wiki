@@ -24,7 +24,7 @@ By default, they are available to users with the `sg.preset.moderator` node.
 ## [G]enerate
 `🧩 Add-on` `⛔ Not Implemented`
 ## [H]idden
-Hidden gates do not appear on the sign interface of networked portals on their network.
+Hidden gates do not appear on the sign interfaces of networked portals on their network.
 
 Generally, the hidden flag is used on various networks to hide fixed gates or infrequently used portals.<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
