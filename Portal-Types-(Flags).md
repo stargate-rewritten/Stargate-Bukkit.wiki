@@ -67,7 +67,7 @@ When a user enters a random gate, the gate will choose a random gate on its netw
 Generally, always-on gates are used in server spawns (similar to a RTP system), build showcases, and minigames.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## Force-[S]hown
-`⚠️ Deprecated`
+`⚠️ Deprecated`<br>
 Previous versions of stargate hid fixed gates from network lists; the `S` flag would force such gates to show up on said lists.
 
 Currently, this flag will force private gates to show up on network lists that such gates would otherwise be hidden from.<br>
@@ -78,7 +78,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 ## [T]erminal
 `⛔ Not Implemented`
 ## Legacy B[U]ngee 
-`⚠️ Deprecated`
+`⚠️ Deprecated`<br>
 Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation.<br>
 The `u` flag is very antiquated, and uses a completely different sign format than is disparate to all other flags and gates in this plugin.
 
