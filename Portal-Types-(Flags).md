@@ -73,7 +73,7 @@ Previous versions of stargate hid fixed gates from network lists; the `S` flag w
 Currently, this flag will force private gates to show up on network lists that such gates would otherwise be hidden from.<br>
 Note that users will still be unable to access these private gates, and as such, this flag is purely visual at present.
 
-`S` gates are rarely used, and are purely kept for backwards compatibility.<br>
+`S` gates are rarely used, and are kept solely for backwards compatibility.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 ## [T]erminal
 `⛔ Not Implemented`
