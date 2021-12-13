@@ -1,8 +1,8 @@
 # Sign Placement
 To create a gate, simply build portal that corresponds to a valid `.gate` format.
 
-If you would like to use a custom activator material, place a button/coral on the corresponding *control surface* at this stage; SG will not try to overwrite it.<br>
-Next, place a sign (made of any material) on the remaining *control surface*:<br>
+If you would like to use a custom activator material, place a button/coral on the corresponding *control surface* at this stage.<br>
+Next, place a sign (made of any material) on the remaining *control surface*. SG will not overwrite activators or signs!:<br>
 <img src="https://i.imgur.com/XFEPjkn.png" alt="sign placement" width=60% />
 
 # Sign Contents
@@ -97,3 +97,8 @@ AP
 
 The `A` flag means that the portal is always-on (it does not need to be activated with a button).<br>
 The `P` flag means that the portal is private (only user1 is able to use/enter it).
+
+
+# Sign formatting
+After the you have finished the sign (and therefore, the portal), you may recolour it;<br>
+SG allows signs to be modified through vanilla colouring mechanics (i.e. right-clicking with dyes and/or glow squid ink).
