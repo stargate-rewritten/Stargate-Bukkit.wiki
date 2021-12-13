@@ -1,5 +1,8 @@
 # Sign Placement
-To create a gate, simply build portal that corresponds to a valid `.gate` format, and place a sign on its *control surface* material.<br>
+To create a gate, simply build portal that corresponds to a valid `.gate` format.
+
+If you would like to use a custom activator material, place a button/coral on the corresponding *control surface* at this stage; SG will not try to overwrite it.<br>
+Next, place a sign (made of any material) on the remaining *control surface*:<br>
 <img src="https://i.imgur.com/XFEPjkn.png" alt="sign placement" width=60% />
 
 # Sign Contents
