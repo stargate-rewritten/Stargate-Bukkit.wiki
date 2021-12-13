@@ -29,8 +29,7 @@ Hidden gates do not appear on the sign interfaces of networked portals on their 
 Generally, the hidden flag is used on various networks to hide fixed gates or infrequently used portals.<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [I]nterserver
-A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network!<br>
-`i` gates work on Waterfall and Bungee proxies, and require a remote relational database to function.
+A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network! `i` gates work on Waterfall and Bungee proxies, and require a remote relational database to function.
 
 Simply make any portal as you normally would, only this time, include the `i` flag.<br>
 To connect to it, use normal syntax; just be cognizant that `i` portals will only be able to see other portals if they also have the `i` flag.
