@@ -26,7 +26,7 @@ By default, they are available to users with the `sg.preset.moderator` node.
 ## [H]idden
 Hidden gates do not appear on the sign interface of networked portals on their network.
 
-Generally, always-on gates are used on personal networks to hide fixed gates or infrequently used portals.<br>
+Generally, the hidden flag is used on various networks to hide fixed gates or infrequently used portals.<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [I]nterserver
 A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network!<br>
@@ -54,17 +54,48 @@ By default, they are available to users with the `sg.preset.builder` node.
 ## T[O]ggle
 `⛔ Not Implemented`
 ## [P]rivate
-Text
+Private gates are gates on your personal network that you, and only you, can see and use.<br>
+Other users will not be able to activate private gates; additionally, they will not be able to use them as their destination.
+
+Generally, private gates are used on personal networks for private utilities (farms, bases, etc.).<br>
+By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [Q]uiet
-Text
+`⛔ Not Implemented`
 ## [R]andom
-Text
+Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
+When a user enters a random gate, the gate will choose a random gate on its network to teleport said user to.
+
+Generally, always-on gates are used in server spawns (similar to a RTP system), build showcases, and minigames.<br>
+By default, they are available to users with the `sg.preset.moderator` node.
 ## Force-[S]hown
-Text
+`⚠️ Deprecated`
+Previous versions of stargate hid fixed gates from network lists; the `S` flag would force such gates to show up on said lists.
+
+Currently, this flag will force private gates to show up on network lists that such gates would otherwise be hidden from.<br>
+Note that users will still be unable to access these private gates, and as such, this flag is purely visual at present.
+
+`S` gates are rarely used, and are purely kept for backwards compatibility.<br>
+By default, they are available to users with the `sg.preset.builder` node.
 ## [T]erminal
 `⛔ Not Implemented`
 ## Legacy B[U]ngee 
 `⚠️ Deprecated`
-Text
+Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation.<br>
+The `u` flag is very antiquated, and uses a completely different sign format than is disparate to all other flags and gates in this plugin.
+
+`u` portals can be made with the following sign formatting.<br>
+Note that they can not connect to any other stargate portal, with the sole exception being another `u` gate.
+
+```
+Portal Name
+Destination Portal Name
+Destination Server Name
+FLAGS
+```
+
+`u` gates primarily exist for reverse compatibility reasons; legacy imports will keep existing bungee gates and transform them into this format.<br>
+Otherwise, `u` gates are sometimes used for their simple protocol; they can be used without the need for a remote relational database.
+
+By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
 `🧩 Add-on` `⛔ Not Implemented`
