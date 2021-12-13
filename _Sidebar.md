@@ -11,4 +11,3 @@
 # For Developers
 * Javadocs
 * Stargate API
-* Submitting Add-ons
