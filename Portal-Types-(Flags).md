@@ -42,7 +42,6 @@ By default, they are available to users with the `sg.preset.builder` node.
 `🟢 Unused`
 ## [L]ectern
 `🧩 Add-on` `⛔ Not Yet Implemented`
-Text
 ## M
 `🟢 Unused`
 ## [N]o Network
