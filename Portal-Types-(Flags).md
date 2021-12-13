@@ -91,8 +91,7 @@ Destination Server Name
 FLAGS
 ```
 
-`u` gates primarily exist for reverse compatibility reasons; legacy imports will keep existing bungee gates and transform them into this format.<br>
-Otherwise, `u` gates are sometimes used for their simple protocol; they can be used without the need for a remote relational database.
+`u` gates primarily exist for reverse compatibility reasons; legacy imports will keep existing bungee gates and transform them into this format. Apart from that, `u` gates are sometimes used for their simple protocol; they can be used without the need for a remote relational database.
 
 By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
