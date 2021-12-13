@@ -82,7 +82,7 @@ example1
 
 ```
 ## Line Four: Flags
-Gates can be customised through the use of flags; groups of letters that can be appended to the end of a sign to induce specific behaviours. A full list of available flags can be found here.
+Gates can be customised through the use of flags; groups of letters that can be appended to the end of a sign to induce specific behaviours. A full list of available flags can be found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Portal-Types-(Flags)).
 
 For example, the `A` flag and the `P` flag can be used to create this portal:
 ```
