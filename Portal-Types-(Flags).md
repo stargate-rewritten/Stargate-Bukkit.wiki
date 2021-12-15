@@ -58,7 +58,11 @@ Other users will not be able to activate private gates; additionally, they will 
 Generally, private gates are used on personal networks for private utilities (farms, bases, etc.).<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [Q]uiet
-Does not show the teleport message after a teleportation.
+By default, whenever a player interacts with a stargate, certain messages are sent to chat.<br>
+For example, "Gate Destroyed", "Gate Created", "Teleported", etc.
+
+When gates have the `Q` flag, these messages are hidden; perfect for roleplay server!<br>
+By default, `Q` gates are available to users with the `sg.preset.builder` node.
 ## [R]andom
 Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
 When a user enters a random gate, the gate will choose a random gate on its network to teleport said user to.
@@ -66,7 +70,12 @@ When a user enters a random gate, the gate will choose a random gate on its netw
 Generally, random gates are used for RTP systems, build showcases, and minigames.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## Force-[S]hown
-Forces any type of hidden gate (Private, Hidden) to be in the list of available destinations.
+Certain types of portals are inaccessible and/or hidden to normal users.<br>
+These include gates with the `P` flag and the `H` flag.
+
+`S` gates forcefully show any such gates on their network; if a `S` gate is on a network with a `P` gate, normal users will be able to access that `P` gate through the `S` gate.
+
+`S` gates are often used for certain types of server utilities.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## [T]erminal
 `⛔ Not Yet Implemented`
