@@ -58,7 +58,7 @@ Other users will not be able to activate private gates; additionally, they will 
 Generally, private gates are used on personal networks for private utilities (farms, bases, etc.).<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [Q]uiet
-`⛔ Not Yet Implemented`
+Does not show the teleport message after a teleportation.
 ## [R]andom
 Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
 When a user enters a random gate, the gate will choose a random gate on its network to teleport said user to.
@@ -66,14 +66,8 @@ When a user enters a random gate, the gate will choose a random gate on its netw
 Generally, random gates are used for RTP systems, build showcases, and minigames.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## Force-[S]hown
-`⚠️ Deprecated`<br>
-Previous versions of stargate hid fixed gates from network lists; the `S` flag would force such gates to show up on said lists.
-
-Currently, this flag will force private gates to show up on network lists that such gates would otherwise be hidden from.<br>
-Note that users will still be unable to access these private gates, and as such, this flag is purely visual at present.
-
-`S` gates are rarely used, and are kept solely for backwards compatibility.<br>
-By default, they are available to users with the `sg.preset.builder` node.
+Forces any type of hidden gate (Private, Hidden) to be in the list of available destinations.
+By default, they are available to users with the `sg.preset.moderator` node.
 ## [T]erminal
 `⛔ Not Yet Implemented`
 ## Legacy B[U]ngee 
