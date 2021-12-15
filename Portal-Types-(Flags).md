@@ -61,7 +61,7 @@ By default, they are available to users with the `sg.preset.gatemaker` node.
 By default, whenever a player interacts with a stargate, certain messages are sent to chat.<br>
 For example, "Gate Destroyed", "Gate Created", "Teleported", etc.
 
-When gates have the `Q` flag, these messages are hidden; perfect for roleplay server!<br>
+When gates have the `Q` flag, these messages are hidden; perfect for roleplay servers!<br>
 By default, `Q` gates are available to users with the `sg.preset.builder` node.
 ## [R]andom
 Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
