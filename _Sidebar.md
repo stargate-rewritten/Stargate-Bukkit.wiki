@@ -9,5 +9,5 @@
 * [Creating Portals](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Creating-Portals)
 * [Portal Types (Flags)](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Portal-Types-(Flags))
 # For Developers
-* Javadocs
-* Stargate API
+* [Javadocs](https://stargate-rewritten.github.io/bukkit-developer-docs/)
+* [Stargate API](https://stargate-rewritten.github.io/bukkit-developer-docs/net/TheDgtl/Stargate/api/package-summary.html)
