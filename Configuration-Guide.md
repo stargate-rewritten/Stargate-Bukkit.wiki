@@ -32,7 +32,7 @@ The `listing` style specifies if, and how, gates are listed on networked gates d
 Gate colours are determined [in pairs](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/352487dd0a76596755f3dfb3cb04f0f9701407be/src/main/java/net/TheDgtl/Stargate/network/portal/formatting/LineColorFormatter.java#L191-L196), and take into account the brightness of a their sign.<br>
 `B` gates list in purple, `S` gates list in cyan, `H` gates list in yellow, `F` gates list in green, `P` gates list in red, and `I` gates list in pink.
 
-The below graphic can be used when determining your desired style; note that colours have been exaggerated to add clarity.
+The below graphic can be used when determining your desired style; note that colours have been exaggerated to add clarity.<br>
 <img src="https://i.imgur.com/I6yyERw.png" alt="Stargate signStyle pointer and listing guide image" width="80%" />
 
 
