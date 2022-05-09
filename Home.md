@@ -1,5 +1,5 @@
 ## Background
-Stargate-Bukkit is the original MineCraft portal plugin; it existed for as long as MineCraft server modding has been feasible!
+Stargate-Bukkit is the original MineCraft portal plugin; it has existed for as long as MineCraft server modding has been feasible!
 
 The project was originally conceived and developed by Dinnerbone, who eventually went on to develop for Bukkit and Mojang.<br>
 In 2011, Dinnerbone [authorized the community](https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/) to continue his work; since then, [the project](https://github.com/stargate-bukkit) has been maintained by [dozens of individual developers](https://github.com/stargate-bukkit/Stargate-Bukkit/graphs/contributors).
