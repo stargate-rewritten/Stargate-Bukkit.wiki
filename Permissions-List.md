@@ -6,7 +6,7 @@ The presets provided below are groupings of permission nodes that should satisfy
 
 
 ## `sg.preset.user`
-> Note that the gatemaker preset is granted to all users by default.<br>
+> Note that the user preset is granted to all users by default.<br>
 > If you would like to change that, [negate](https://luckperms.net/wiki/Permission-Commands#lp-usergroup-usergroup-permission-set-node-truefalse-context) the `sg.preset.user` node.
 
 **This preset is intended to be given to players who will be using -- but not making -- stargates.**<br>
