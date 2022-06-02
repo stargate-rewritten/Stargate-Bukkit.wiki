@@ -2,12 +2,17 @@ _The below are permission nodes; for more information, see [this](https://luckpe
 
 # Permission Presets
 The presets provided below are groupings of permission nodes that should satisfy most use cases.<br>
-> **If you require a full list of all possible permission nodes, see this [link](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/completeRefactor/src/main/resources/plugin.yml#L14-L224).**
+> **If you require a full list of all possible permission nodes, see this [link](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/91d4475e49d4629f91a46b2ad33c23ca3ece90f2/src/main/resources/plugin.yml#L14-L314).**
 
+
+> Note that the gatemaker preset is granted to all users by default.
+> If you would like to change that, [negate](https://luckperms.net/wiki/Permission-Commands#lp-usergroup-usergroup-permission-set-node-truefalse-context) the `sg.preset.user` node.
 ## `sg.preset.user`
 **This preset is intended to be given to players who will be using -- but not making -- stargates.**<br>
 Users with this node are able to make use of all already-created, normal, stargates in the world.
 
+> Note that the gatemaker preset is granted to all users by default.
+> If you would like to change that, [negate](https://luckperms.net/wiki/Permission-Commands#lp-usergroup-usergroup-permission-set-node-truefalse-context) the `sg.preset.gatemaker` node.
 ## `sg.preset.gatemaker` (inherits user)
 **This preset is intended to be given to players who will be making basic stargates for personal usage.**<br>
 Users with this node are able to create and destroy stargates on their own personal (username-based) network.
