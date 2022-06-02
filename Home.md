@@ -2,7 +2,7 @@
 Stargate-Bukkit is the original MineCraft portal plugin; it has existed for as long as MineCraft server modding has been feasible!
 
 The project was originally conceived and developed by Dinnerbone, who eventually went on to develop for Bukkit and Mojang.<br>
-In 2011, Dinnerbone [authorized the community](https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/) to continue his work; since then, [the project](https://github.com/stargate-bukkit) has been maintained by [dozens of individual developers](https://github.com/stargate-bukkit/Stargate-Bukkit/graphs/contributors).
+In 2011, Dinnerbone [authorized the community](https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/) to continue his work; since then, [the project](https://stargate.thorinwasher.dev) has been maintained by [dozens of individual developers](https://github.com/stargate-bukkit/Stargate-Bukkit/graphs/contributors).
 
 ## Features
 **Immersive**|**User-Oriented**|**Capable**
@@ -11,4 +11,4 @@ Stargate's interface is integrated within gameplay; players can create, use, and
 
 **Configurable**|**Expandable**|**Customizable**
 :----------------------------------:|:----------------------------------:|:----------------------------------:
-Stargate has a comprehensive and intuitive config, highly granular permissions, and multi-language support!|The StarGate community has developed an ecosystem of [add-ons](https://github.com/search?q=topic%3Aaddon+org%3Astargate-bukkit+fork%3Atrue), which collectively add integration and design-philosophy expansions to the plugin.|Stargate supports numerous customizations; from sign formatting to gate designs, all user-facing details can be modified!
+Stargate has a comprehensive and intuitive config, highly granular permissions, and multi-language support!|The StarGate community has developed an ecosystem of [add-ons](https://github.com/stargate-rewritten/Stargate-Bukkit/wiki/Addons), which collectively add integration and design-philosophy expansions to the plugin.|Stargate supports numerous customizations; from sign formatting to gate designs, all user-facing details can be modified!
