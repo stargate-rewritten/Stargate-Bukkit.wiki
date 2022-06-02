@@ -54,10 +54,10 @@ Simply replace your old stargate.jar with a new one and restart your server; thi
 Full|[EpicKnarvik97's Stargate Rewrite](https://git.knarcraft.net/EpicKnarvik97/Stargate)
 Full|[All Old Versions of the Stargate-Bukkit Project](https://github.com/stargate-bukkit/Stargate-Bukkit)
 Full|[PseudoKnight's Fork](https://github.com/PseudoKnight/Stargate-Bukkit)
-Full|[Drakia's Original Port](https://github.com/TheDgtl/Stargate-Bukkit)
+Partial|[Drakia's Original Port](https://github.com/TheDgtl/Stargate-Bukkit)
 Untested|[The Entire Drakia Ecosystem](https://github.com/stargate-bukkit/Stargate-Bukkit/network/members)
 Untested|[Pie_Flavour's Sponge Port]()
-Partial (Settings Only)|[Dinnerbone's Original Stargate for Hmod](https://github.com/stargate-bukkit/Stargate-Hmod)
+Minimal (Settings Only)|[Dinnerbone's Original Stargate for Hmod](https://github.com/stargate-bukkit/Stargate-Hmod)
 
 Note that your old permissions (`stargate.<>`) will be handled wherever possible.<br>
 Having said that, we suggest upgrading to the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)).
