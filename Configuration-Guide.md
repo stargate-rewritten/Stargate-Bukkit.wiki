@@ -1,7 +1,7 @@
 Stargate can be configured through three files:
 
 # `config.yml`
-The `config.yml` file can be found by default in the Stargate folder; a copy of it can also be found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/completeRefactor/src/main/resources/config.yml).<br>
+The `config.yml` file can be found by default in the Stargate folder; a copy of it can also be found [here](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/dev/src/main/resources/config.yml).<br>
 
 **This file is intended to be of use to all administrators, and as such, it has been thoroughly commented for ease-of-use.**<br>
 **For settings that can be especially complex, the below info can be used in addition to the comments mentioned above**. 
@@ -29,7 +29,7 @@ The `defaultBackground` colour is used for most text printed on a light sign (i.
 The `pointer` style specifies the colours of the `-``-` and `>``<` characters used to show the current gate and its destination.<br>
 The `listing` style specifies if, and how, gates are listed on networked gates depending on their primary category (determined by flags).
 
-Gate colours are determined [in pairs](https://github.com/stargate-bukkit/Stargate-Bukkit/blob/352487dd0a76596755f3dfb3cb04f0f9701407be/src/main/java/net/TheDgtl/Stargate/network/portal/formatting/LineColorFormatter.java#L191-L196), and take into account the brightness of a their sign.<br>
+Gate colours are determined [in pairs](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/91d4475e49d4629f91a46b2ad33c23ca3ece90f2/src/main/java/net/TheDgtl/Stargate/network/portal/formatting/LineColorFormatter.java#L155-L160), and take into account the brightness of a their sign.<br>
 `B` gates list in purple, `S` gates list in cyan, `H` gates list in yellow, `F` gates list in green, `P` gates list in red, and `I` gates list in pink.
 
 The below graphic can be used when determining your desired style; note that colours have been exaggerated to add clarity.<br>
