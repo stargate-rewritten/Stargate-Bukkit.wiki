@@ -68,7 +68,7 @@ If you manually write certain keys at the end of your file, you can access some 
 When interacting with these properties, it is generally assumed that you already know what you are doing.<br>
 These keys are poorly documented; if you don't already know what one does, you probably shouldn't be using it.
 
-Documentation: [View Source Code](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/dev/src/main/java/net/TheDgtl/Stargate/config/ConfigurationOption.java)
+Documentation: [View Source Code](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/dev/src/main/java/net/TheDgtl/Stargate/config/ConfigurationOption.java)<br>
 Possible Key Values:
 ```yaml
 #Currently Implemented
