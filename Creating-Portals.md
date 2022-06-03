@@ -101,4 +101,4 @@ The `P` flag means that the portal is private (only user1 is able to use/enter i
 
 # Sign formatting
 After the you have finished the sign (and therefore, the portal), you may recolour it;<br>
-SG allows signs to be modified through vanilla colouring mechanics (i.e. right-clicking with dyes and/or glow squid ink).
+SG allows signs to be modified through vanilla colouring mechanics (i.e. right-clicking with dyes).
