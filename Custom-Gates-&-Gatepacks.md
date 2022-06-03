@@ -3,7 +3,7 @@ A gate format is a collection of blocks that, when built in-game, constitutes a 
 You can create as many gate formats as you want; they are to be are stored in `.gate` files within your `plugins/Stargate/gates/` folder.
 
 `.gate` files must be laid out a specific way; the first lines are used for material information and the last lines are used for material layout.<br>
-There are [four default files](https://github.com/stargate-bukkit/Stargate-Bukkit/tree/completeRefactor/src/main/resources/gates) in the gates folder; each shows a particular aspect of the gate system, as will be explored below.
+There are [four default files](https://github.com/stargate-rewritten/Stargate-Bukkit/tree/dev/src/main/resources/gates) in the gates folder; each shows a particular aspect of the gate system, as will be explored below.
 
 ## Basic Gates
 > This example uses `nether.gate`
