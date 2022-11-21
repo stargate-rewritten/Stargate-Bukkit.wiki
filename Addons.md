@@ -24,7 +24,7 @@ Via the plugin's [API](https://stargate-rewritten.github.io/bukkit-developer-doc
 > Add-ons that allow Stargate to interact with other (third-party) plugins.
  
 | 👀 | Author | Name | Status | Description | | |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:-------------:|:---:|:---:|:---:|:---:|
 | 🌟 | [Thorin](https://github.com/Thorinwasher) | **SG-PAPI** | 🔴 | Adds a collection of [placeholders](https://www.spigotmc.org/resources/placeholderapi.6245/) that are fed information from SG. | [docs](https://github.com/stargate-rewritten/SG-PAPI#readme) | [download](https://github.com/stargate-rewritten/SG-PAPI) |
 | 🌟 | [Knarvik](https://github.com/EpicKnarvik97) | **SG-Factions** | 🔴 | Deeply integrates StarGate's features with Factions-Like gamemodes. | [docs](https://github.com/stargate-rewritten/SG-Factions#readme) | [download](https://github.com/stargate-rewritten/SG-Factions) |
 | 🌟 | [Pheotis](https://github.com/Pheotis) | **SG-Towny** | 🔴 | Deeply integrates StarGate's features with Towny-Like gamemodes. | [docs](https://github.com/stargate-rewritten/SG-Towny#readme) | [download](https://github.com/stargate-rewritten/SG-Towny) |
