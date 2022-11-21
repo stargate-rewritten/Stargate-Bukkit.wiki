@@ -16,16 +16,16 @@ Via the plugin's [API](https://stargate-rewritten.github.io/bukkit-developer-doc
 ## Additions
 > Add-ons that add new behaviour, interactions, or customizations to Stargate's base experience.
 
-| 👀 | Author | Name | Status | Description | Docs | Download |
+| 👀 | Author | Name | Status | Description | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ⭐ | [Pseudo](https://github.com/PseudoKnight) | **SG-MethodScript** | 🟡 | Exposes [Stargate's API](https://sgrewritten.org/bukkit-developer-docs/net/TheDgtl/Stargate/api/StargateAPI.html) to [Methodscript](https://methodscript.com/docs/3.3.5/index.html) (Allows for advanced portal scripting). | [Link](https://github.com/stargate-rewritten/SG-MethodScript#readme) | [link](https://github.com/stargate-rewritten/SG-MethodScript) |
+| ⭐ | [Pseudo](https://github.com/PseudoKnight) | **SG-MethodScript** | 🟡 | Exposes [Stargate's API](https://sgrewritten.org/bukkit-developer-docs/net/TheDgtl/Stargate/api/StargateAPI.html) to [Methodscript](https://methodscript.com/docs/3.3.5/index.html) (Allows for advanced portal scripting). | [docs](https://github.com/stargate-rewritten/SG-MethodScript#readme) | [download](https://github.com/stargate-rewritten/SG-MethodScript)
 
 ## Integrations
 > Add-ons that allow Stargate to interact with other (third-party) plugins.
-
-| 👀 | Author | Name | Status | Description | Docs | Download |
+ 
+| 👀 | Author | Name | Status | Description | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 🌟 | [Thorin](https://github.com/Thorinwasher) | **SG-PAPI** | 🔴 | Adds a collection of [placeholders](https://www.spigotmc.org/resources/placeholderapi.6245/) that are fed information from SG. | [link](https://github.com/stargate-rewritten/SG-PAPI#readme) | [link](https://github.com/stargate-rewritten/SG-PAPI) |
-| 🌟 | [Knarvik](https://github.com/EpicKnarvik97) | **SG-Factions** | 🔴 | Deeply integrates StarGate's features with Factions-Like gamemodes. | [link](https://github.com/stargate-rewritten/SG-Factions#readme) | [link](https://github.com/stargate-rewritten/SG-Factions) |
-| 🌟 | [Pheotis](https://github.com/Pheotis) | **SG-Towny** | 🔴 | Deeply integrates StarGate's features with Towny-Like gamemodes. | [link](https://github.com/stargate-rewritten/SG-Towny#readme) | [link](https://github.com/stargate-rewritten/SG-Towny) |
-| ✔️ | [Ghost](https://github.com/Ghost-chu) | **SG-Dynmap** | 🟢 | Displays StarGate networks on maps generated with [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/). | [link](https://github.com/stargate-rewritten/SG-Dynmap#readme) | [link](https://github.com/stargate-rewritten/SG-Dynmap)
+| 🌟 | [Thorin](https://github.com/Thorinwasher) | **SG-PAPI** | 🔴 | Adds a collection of [placeholders](https://www.spigotmc.org/resources/placeholderapi.6245/) that are fed information from SG. | [docs](https://github.com/stargate-rewritten/SG-PAPI#readme) | [download](https://github.com/stargate-rewritten/SG-PAPI) |
+| 🌟 | [Knarvik](https://github.com/EpicKnarvik97) | **SG-Factions** | 🔴 | Deeply integrates StarGate's features with Factions-Like gamemodes. | [docs](https://github.com/stargate-rewritten/SG-Factions#readme) | [download](https://github.com/stargate-rewritten/SG-Factions) |
+| 🌟 | [Pheotis](https://github.com/Pheotis) | **SG-Towny** | 🔴 | Deeply integrates StarGate's features with Towny-Like gamemodes. | [docs](https://github.com/stargate-rewritten/SG-Towny#readme) | [download](https://github.com/stargate-rewritten/SG-Towny) |
+| ✔️ | [Ghost](https://github.com/Ghost-chu) | **SG-Dynmap** | 🟢 | Displays StarGate networks on maps generated with [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/). | [docs](https://github.com/stargate-rewritten/SG-Dynmap#readme) | [download](https://github.com/stargate-rewritten/SG-Dynmap)
