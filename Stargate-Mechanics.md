@@ -6,7 +6,7 @@ https://github.com/stargate-rewritten/Stargate-Mechanics
 Placeholder Text
 ## Ephemeral Gate Types
 Placeholder Text
-## Dynamic Gate Types
+## Redstone Gate Types
 Placeholder Text
 ## Emergent Gate Types
 Placeholder Text
