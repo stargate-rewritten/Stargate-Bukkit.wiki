@@ -1,4 +1,4 @@
-Plaecholder documentation for the Stargate-Mechanics module.
+Plaecholder documentation for the Stargate-Mechanics module.<br>
 https://github.com/stargate-rewritten/Stargate-Mechanics
 
 # Features
