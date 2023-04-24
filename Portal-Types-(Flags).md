@@ -99,8 +99,8 @@ FLAGS
 By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
 `🧩 Add-on` `⛔ Not Yet Implemented`
-## W
-`🟢 Unused`
+## [W]eb
+`🧩 Add-on` `⛔ Not Yet Implemented`
 ## X
 `🟢 Unused`
 ## Y
