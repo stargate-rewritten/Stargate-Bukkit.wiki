@@ -40,7 +40,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 `🟢 Unused`
 ## K
 `🟢 Unused`
-## [L]ectern
+## [L]ibrary
 `🧩 Add-on` `⛔ Not Yet Implemented`
 ## M
 `🟢 Unused`
@@ -99,8 +99,8 @@ FLAGS
 By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
 `🧩 Add-on` `⛔ Not Yet Implemented`
-## [W]eb
-`🧩 Add-on` `⛔ Not Yet Implemented`
+## W
+`🟢 Unused`
 ## X
 `🟢 Unused`
 ## Y
