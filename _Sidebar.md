@@ -11,3 +11,7 @@
 # For Developers
 * [Javadocs](https://sgrewritten.org/javadocs)
 * [Stargate API](https://sgrewritten.org/api)
+
+> # NOTE:
+> __**This wiki is for the upcoming rewritten version of StarGate.**__<br>
+> **For Legacy (<1.0.0.0) versions, please use the [legacy wiki](https://sgrewritten.org/LegacyWiki)!**
