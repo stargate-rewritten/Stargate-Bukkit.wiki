@@ -1,0 +1,32 @@
+bq. This page is a WORK IN PROGRESS.
+It is currently being edited.
+A final version will be available soon.
+
+h1. Introduction
+
+h2. Background
+
+Despite having grown to encompass a great many features since it was initially developed in 2010, Stargate remains underpinned by its initial philosophy.
+This Design Philosophy was first conceived by Sturmeh and Dinnerbone, who "made":https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/ future development of this project contingent on its adherence.
+This philosophy was expanded years later by Drakia and has now been formalized on this page by the Stargate Rewritten Project.
+
+h2. Scope
+
+This design philosophy influences the selection, scope, design, and implementations of all features included in StarGate Project's core branch.
+Desirable features that fall outside of the philosophy are instead implemented in modules found here (part of the addon system)
+
+h1. Contents
+
+h2. Rationale
+
+h2. Pillars
+
+|_.Intuitive|_.Immersive|_.Weildy|
+
+h2. Definitions
+
+h3. Designing an Intuitive User Experience
+
+h3. Ensuring Immersive Gameplay
+
+h3. Designing a Weildy Admin Experience
