@@ -22,7 +22,7 @@ Stargate's design philosophy consists of three pillars:
 
 h2. Intuitive
 
-Stargate's primary *goal* is to be *_a transportation system accessible to and constructable by end users_*.
+Stargate's primary *goal* is to be *a transportation system accessible to and* _*intuitively*_ *constructable by end users*.
 It is not enough for a server's users to be able to use portals set up by admins, nor is enough for particularly savvy users to be able to construct portals should they so wish.
 
 Rather, it is necessary by design for end users to be able to create and use portals through the course of their regular gameplay. By promoting user-facing portal systems, our goals with this specification are twofold:
@@ -36,7 +36,7 @@ Rather, it is necessary by design for end users to be able to create and use por
 *** Existing users are better equipped to navigate these communities, and new users are more readily able to find and explore places to reside.
 
 
-*For end-user portal usage and construction to be possible and desirable, it is important that the player-facing system be as* _*intuitive*_ *as possible*.
+For end-user portal usage and construction to be possible and desirable, it is important that the player-facing system be intuitive.
 
 h2. Immersive
 
