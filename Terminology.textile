@@ -11,5 +11,7 @@ Check back soon!
 * Traversable
 * Activator
 * Terminal
+* Legacy
+* Rewrite
 * Addon
 * Module
