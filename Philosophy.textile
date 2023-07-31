@@ -50,6 +50,12 @@ h1. Specifications
 
 h2. Designing an Intuitive User Experience
 
+h3. SG-Mechanics
+
 h2. Ensuring Immersive Gameplay
 
+h3. SG-Interfaces
+
 h2. Designing a Weildy Admin Experience
+
+h3. SG-Customisations
