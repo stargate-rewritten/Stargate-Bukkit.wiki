@@ -40,11 +40,11 @@ Rather, it is necessary by design for end users to be able to create and use por
 
 h2. Immersive
 
-Stargate's primary *vision* is to become *fully and* _*immersively*_ *integrated into the MineCraft experience; into standard and vanilla gameplay*. 
+Stargate's primary *ideal* is to *fully and* _*immersively*_ *integrate its functionality within the MineCraft gameplay experience*.
 
 h2. Weildy
 
-Text
+Stargate's primary *vision* is to be fully controlable in a weildy manner by administrators of all skill levels.
 
 h1. Specifications
 
