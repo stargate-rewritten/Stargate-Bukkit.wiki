@@ -11,3 +11,5 @@ Check back soon!
 * Traversable
 * Activator
 * Terminal
+* Addon
+* Module
