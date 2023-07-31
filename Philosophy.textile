@@ -38,9 +38,13 @@ Rather, it is necessary by design for end users to be able to create and use por
 
 *For end-user portal usage and construction to be possible and desirable, it is important that the player-facing system be as* _*intuitive*_ *as possible*.
 
-h2. Pillars
+h2. Immersive
 
-|_.Intuitive|_.Immersive|_.Weildy|
+Text
+
+h2. Weildy
+
+Text
 
 h1. Specifications
 
