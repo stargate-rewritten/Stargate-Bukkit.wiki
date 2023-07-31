@@ -8,3 +8,4 @@ Check back soon!
 * Control Block
 * Traversable
 * Activator
+* Terminal
