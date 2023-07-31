@@ -44,7 +44,7 @@ Stargate's primary *ideal* is to *fully and* _*immersively*_ *integrate its func
 
 h2. Weildy
 
-Stargate's primary *vision* is to be fully controlable in a weildy manner by administrators of all skill levels.
+Stargate's primary *vision* is to be *accessible and expandable; to be controllable and* _*weildy*_ *by administrators regardless of skill level*.
 
 h1. Specifications
 
