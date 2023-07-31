@@ -40,7 +40,7 @@ Rather, it is necessary by design for end users to be able to create and use por
 
 h2. Immersive
 
-Stargate's secondary goal is to become *a normal element of standard gameplay, fully and* _*immersively*_ *integrated into the MineCraft experience*. 
+Stargate's primary *vision* is to become *fully and* _*immersively*_ *integrated into the MineCraft experience; into standard and vanilla gameplay*. 
 
 h2. Weildy
 
