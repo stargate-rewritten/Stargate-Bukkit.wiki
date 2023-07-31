@@ -36,7 +36,7 @@ Rather, it is necessary by design for end users to be able to create and use por
 *** Existing users are better equipped to navigate these communities, and new users are more readily able to find and explore places to reside.
 
 
-For end-user portal usage and construction to be possible and desirable, it is important that the player-facing system be intuitive.
+For end-user portal usage and construction to be possible and desirable, an intuitive player-facing system is a must.
 
 h2. Immersive
 
