@@ -2,8 +2,7 @@ h1. Introduction
 
 h2. Background
 
-Despite having grown to encompass a great many features since it was initially developed in 2010, Stargate remains underpinned by its initial philosophy. 
-This Design Philosophy was first conceived by Sturmeh and Dinnerbone, who "made":https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/ future development of this project contingent on its adherence.
+Despite having grown to encompass a great many features since it was initially developed in 2010, Stargate remains underpinned by its initial philosophy. This Design Philosophy was first conceived by Sturmeh and Dinnerbone, who "made":https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/ future development of this project contingent on its adherence.
 
 This philosophy was expanded years later by Drakia and has now been formalized on this page by the Stargate Rewritten Project.
 
