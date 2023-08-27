@@ -63,7 +63,7 @@ These three administrative requirements are mostly grounded in our past as a pro
 * *Accessible to New Admins*
 ** A ubiquitous presence at the dawn of MC multiplayer, SG was once widely used by new admins on their first servers.
 *** While this is not always the case anymore, we still hope to be accessible to such users.
-** Configuring StarGate should be self explanatory:
+** Configuring StarGate should be self explanatory.
 * *Accessible Outside of the Anglosphere*
 ** For the past decade, up to half of SG communities have been non-english (especially JP & CN).
 *** Everything necessary for the plugin to run should be localised; including user-facing messages and key admin-facing documentation and explanations.
