@@ -91,7 +91,7 @@ h2. Ensuring an Intuitive User Experience
 h3. SG-Mechanics
 
 bq. *If a feature is only useful to a small subset of users, difficult to explain, and/or _unintuitive_;*
-*Provided the feature is also _immersive_, it belongs in the SG-Mechanics Module*.
+*Provided the feature is also _immersive_, it belongs in the "Stargate-Mechanics":https://github.com/stargate-rewritten/Stargate-Mechanics Module*.
 
 h2. Ensuring Immersive Gameplay
 * Commands, non-vanilla interfaces, etc. must not be a requirement to make, use, or destroy StarGates.
@@ -101,7 +101,7 @@ h2. Ensuring Immersive Gameplay
 h3. SG-Interfaces
 
 bq. *If a feature _breaks gameplay immersion_, but is also useful or facilitiates a requested use case*;
-*Provided the feature is also _intuitive_, it belongs in the SG-Interfaces Module*.
+*Provided the feature is also _intuitive_, it belongs in the "Stargate-Interfaces":https://github.com/stargate-rewritten/Stargate-Interfaces Module*.
 
 h2. Ensuring a Weildy Admin Experience
 *  Any feature requiring an additional .yml configuration file(s) or exceedingly granular file-based that may be described as applying "tweaks" belongs in neither the Core nor its documentation.
@@ -111,4 +111,4 @@ h2. Ensuring a Weildy Admin Experience
 h3. SG-Customisations
 
 bq. *If a _control_ customises or tweaks useful behaviour, but requires an editor or extra .yml file*;
-*Provided adequate documentation / intuition, it belongs in the SG-Customisations module*
+*Provided adequate documentation / intuition, it belongs in the "Stargate-Customisations":https://github.com/stargate-rewritten/Stargate-Customizations module*
