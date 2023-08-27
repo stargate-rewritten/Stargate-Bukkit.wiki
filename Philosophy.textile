@@ -8,7 +8,7 @@ This Design Philosophy was first conceived by Sturmeh and Dinnerbone, who "made"
 
 h2. Scope
 
-     This design philosophy influences the selection, scope, design, and implementations of all features included in StarGate Project's core branch. Desirable features that fall outside of the philosophy are instead implemented in modules found here (part of the addon system).
+     This design philosophy influences the selection, scope, design, and implementations of all features included in StarGate Project's core branch. Desirable features that fall outside of the philosophy are instead implemented in modules found "here":https://github.com/stargate-rewritten/Stargate-Bukkit/wiki/Addons#advanced-modules (part of the "Addon System":https://sgrewritten.org/addons).
 
 h1. Pillars and Their Rationale
 
