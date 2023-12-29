@@ -12,6 +12,11 @@
 * [Javadocs](https://sgrewritten.org/javadocs)
 * [Stargate API](https://sgrewritten.org/api)
 
+> [!IMPORTANT]
+>
+> This is the rewrite (>1.0.0.0) wiki!<br>The legacy wiki (>1.0.0.0) is [here](https://sgrewritten.org/LegacyWiki)!
+
 > # /!\ !!!! NOTE !!!! /!\
+>
 > __**This is the rewrite (>1.0.0.0) wiki!**__<br>
 > **The Legacy (<1.0.0.0) wiki is [here](https://sgrewritten.org/LegacyWiki)!**
