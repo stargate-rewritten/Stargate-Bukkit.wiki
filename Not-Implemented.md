@@ -1,8 +1,4 @@
----
-typora-copy-images-to: ./Images
----
-
-![ConstructionSite](D:\Localfiles\Documents\GitHub\Stargate-Bukkit.wiki\Images\ConstructionSite.jpg)
+![ConstructionSite](./assets/ConstructionSite.jpg)
 
 # <center>NOT IMPLEMENTED
 
