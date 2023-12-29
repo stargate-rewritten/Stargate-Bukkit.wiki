@@ -1,8 +1,20 @@
-## Background
-Stargate-Bukkit is the original MineCraft portal plugin; it has existed for as long as MineCraft server modding has been feasible!
+> [!IMPORTANT]  
+> The rewritten version is currently in alpha; sgrewritten.org's current release is a Unified Legacy Build!<br>***Documentation for legacy builds can be found [here](https://sgrewritten.org/legacywiki!***
 
-The project was originally conceived and developed by Dinnerbone, who eventually went on to develop for Bukkit and Mojang.<br>
-In 2011, Dinnerbone [authorized the community](https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/) to continue his work; since then, [the project](https://stargate.thorinwasher.dev) has been maintained by [dozens of individual developers](https://github.com/stargate-bukkit/Stargate-Bukkit/graphs/contributors).
+
+
+> [!NOTE]  
+> This documentation covers the rewritten version of SG, supporting versions 1.17+.<BR>Builds for older versions may be found [here](https://sgrewritten.org/esr), but are minimally supported.
+
+# Introduction
+
+**The original, and still the best, transportation solution for the [Bukkit](https://docs.papermc.io/paper) ecosystem!**<br>A Minecraft [Spigot](https://www.spigotmc.org/wiki/spigot/)/[Paper](https://github.com/PaperMC/Paper) plugin facilitating player interactions through interconnection.
+
+> **:desktop_computer: [Website](https://sgrewritten.org)**<br>**:arrow_down: [Downloads](https://sgrewritten.org/download)**<br>**:speaking_head: [Support](https://sgrewritten.org/discord)**
+
+
+
+*The continuation of Minecraft's first portal plugin, Stargate, by [Sturmeh](https://github.com/sturmeh) and [Dinnerbone](https://github.com/dinnerbone).*<br>*Guided by [the original philosophy](https://sgrewritten.org/philosophy) and [rewritten](https://sgrewritten.org/rewrite) from the ground up for modern versions of MC.*<br>*With inspiration from [Drakia](https://github.com/drakiaxyz)'s [port](https://bukkit.org/threads/stargate-the-original-portal-plugin.3274/) and it's subsequent revivals (notably [SGRevived](https://github.com/epicknarvik97) and [SG10](https://github.com/thorinwasher))*.
 
 ## Features
 **Immersive**|**User-Oriented**|**Capable**
@@ -12,3 +24,4 @@ Stargate's interface is integrated within gameplay; players can create, use, and
 **Configurable**|**Expandable**|**Customizable**
 :----------------------------------:|:----------------------------------:|:----------------------------------:
 Stargate has a comprehensive and intuitive config, highly granular permissions, and multi-language support!|The StarGate community has developed an ecosystem of [add-ons](https://github.com/stargate-rewritten/Stargate-Bukkit/wiki/Addons), which collectively add integration and design-philosophy expansions to the plugin.|Stargate supports numerous customizations; from sign formatting to gate designs, all user-facing details can be modified!
+
