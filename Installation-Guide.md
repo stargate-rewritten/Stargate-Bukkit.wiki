@@ -13,7 +13,7 @@ Having said that, we also support several other platforms; downloads for them ca
 >
 > Stargate-Rewritten has an importer capable of handling data from all bukkit-compatible stargate plugins made since 2013.<br>If you have old data, try swapping out your stargate folder with a copy of your old one and seeing what happens!
 >
-> > [!NOTE]
+> > :information_source:**NOTE**
 > >
 > > Your old permissions (`stargate.<>`) will be handled where possible; it is, however, strongly advised to upgrade to the the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)).
 
