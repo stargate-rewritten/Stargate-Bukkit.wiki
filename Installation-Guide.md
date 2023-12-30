@@ -11,7 +11,7 @@ Having said that, we also support several other platforms; downloads for them ca
 
 > [!TIP]
 >
-> Stargate-Rewritten has an importer capable of handling data from all bukkit-compatible stargate plugins made since 2013.<br>If you have old data, try swapping out your stargate folder with a copy of your old one and seeing what happens!
+> Stargate-Rewritten is capable of importing data from all bukkit-compatible stargate plugins made since 2013.<br>If you have old data, try swapping out your stargate folder with a copy of your old one and seeing what happens!
 >
 > > :information_source:**NOTE**
 > >
