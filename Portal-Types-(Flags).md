@@ -1,4 +1,5 @@
 ## [A]lways-On
+
 Always-on gates are always active; that is to say, they will always display their traversable material.<br>
 Activators (buttons or coral) will not automatically be placed for Always-On gates..
 
@@ -11,12 +12,47 @@ Backwards gates are functionally backwards; when exiting at a backwards gate, us
 Generally, backwards gates are used in spawns and server-builds as a way to hide signs.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 ## [C]ountdown
-`🧩 Add-on` `⛔ Not Yet Implemented`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`
+
+> [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
+>
+> > `C[0d0h0m0s]` entered on a portal sign's flags line.<br>The contents of the brackets are the time until the gate closes, in days, hours, mins, and seconds.<br>For example, the following is a valid portal sign combining the F flag, the B flag, and the D flag:
+> >
+> > ```
+> > Origin
+> > Destination
+> > Network
+> > FD[8d32m]B
+> > ```
+
+> [!NOTE]<br>This flag is incompatible with the `A` flag.
+>
+> This flag destroys the portal on which the flag was applied, after a set period of time.
+
+The `C` flag keeps a portal's iris open for a specified amount of time.
+
+If a short period of time is specified, this effectively results in a longer portal cooldown.<Br>If a long period of time is specified, this effectively results in a temporary `A` portal every time this is activated.
 
 ## Self [D]estruct
-> [!IMPORTANT]<br>**Part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`🧩 Add-on` `⛔ Not Yet Implemented` 
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`
+
+> [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
+>
+> > `D[0d0h0m0s]` entered on a portal sign's flags line.<br>The contents of the brackets are the time until destruction, in days, hours, mins, and seconds.<br>For example, the following is a valid portal sign combining the A flag, the B flag, and the D flag:
+> >
+> > ```
+> > Origin
+> > Destination
+> > Network
+> > AD[8h32s]B
+> > ```
+
+This flag destroys the portal on which the flag was applied, after a set period of time.
+
+Note that the gate is not physically destroyed, but rather, is deactivated. <br>Also, note that this action will occur regardless of chunk loading.
 
 ## [E]lectrified
+
 `🧩 Add-on` `⛔ Not Yet Implemented`
 ## [F]ree
 By default, players using Free gates will not be charged the `usageCost` specified in the config.
