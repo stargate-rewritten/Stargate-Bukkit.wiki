@@ -12,8 +12,10 @@ Generally, backwards gates are used in spawns and server-builds as a way to hide
 By default, they are available to users with the `sg.preset.builder` node.
 ## [C]ountdown
 `🧩 Add-on` `⛔ Not Yet Implemented`
+
 ## Self [D]estruct
-`🧩 Add-on` `⛔ Not Yet Implemented` 
+> [!IMPORTANT]<br>**Part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`🧩 Add-on` `⛔ Not Yet Implemented` 
+
 ## [E]lectrified
 `🧩 Add-on` `⛔ Not Yet Implemented`
 ## [F]ree
