@@ -3,7 +3,7 @@ A gate format is a collection of blocks that, when built in-game, constitutes a 
 You can create as many gate formats as you want; they are to be are stored in `.gate` files within your `plugins/Stargate/gates/` folder.
 
 `.gate` files must be laid out a specific way; the first lines are used for material information and the last lines are used for material layout.<br>
-There are [four default files](https://github.com/stargate-rewritten/Stargate-Bukkit/tree/dev/src/main/resources/gates) in the gates folder; each shows a particular aspect of the gate system, as will be explored below.
+There are [four default files](https://github.com/stargate-rewritten/Stargate-Bukkit/tree/nightly/src/main/resources/gates) in the gates folder; each shows a particular aspect of the gate system, as will be explored below.
 
 ## Basic Gates
 > This example uses `nether.gate`
@@ -138,7 +138,10 @@ For example, see the visualization provided below:
 On occasion, a server will publish their gate library for free as a gate-pack.
 
 To install a gate pack, simply download the applicable zip from the list below and extract it into your gates folder.<br>
-*(Note that the current gatepack format is temporary; a better solution is in the works)*
+
+>  [!CAUTION]
+>
+> The existing gatepack format is informal, poorly defined, and was inherited from legacy.<br>A complete overhaul is planned in the future, but until then, this feature may not be all that useful.
 
 **Name**|**Publisher**|**Link**
 :---|:---|:---
