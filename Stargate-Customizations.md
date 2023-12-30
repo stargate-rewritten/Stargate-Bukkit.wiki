@@ -4,9 +4,9 @@
 
 # Introduction
 
-[Stargate Customizations](https://sgrewritten.org/) is an official module that adds support for highly granular aesthetic and thematic customisations to Stargate Rewritten.
+[Stargate Customizations](https://sgrewritten.org/customizations) is an official module that adds support for highly granular aesthetic and thematic customisations to Stargate Rewritten.
 
-Although it affords a high degree of customisation, SGC accomplishes this by providing highly involved configuration files and other similar user interfaces. Frequently, these configurations are too lengthy, cumbersome, or niche to otherwise be included in the core (see SG's design [https://philosophy](sgrewritten.org/philosophy)).
+Although it affords a high degree of customisation, SGC accomplishes this by providing highly involved configuration files and other similar user interfaces. Frequently, these configurations are too lengthy, cumbersome, or niche to otherwise be included in the core (see SG's design [philosophy](https://sgrewritten.org/philosophy)).
 
 SGC is recommended for experienced administrators and other advanced users seeking to influence the look and feel of their Stargate deployments beyond the limits of what is available in the core module.
 
