@@ -4,7 +4,7 @@
 
 # Introduction
 
-[Stargate Customizations](https://sgrewritten.org/interfaces) is an official module that adds a variety of new ways for users and administrators to interact with Stargates.
+[Stargate Interfaces](https://sgrewritten.org/interfaces) is an official module that adds a variety of new ways for users and administrators to interact with Stargates.
 
 Although these features are often convenient and utile, many of the interfaces used (such as commands) break gameplay immersion and are thus contrary to the [Dinnerbone Principle](https://sgrewritten.org/philosophy).
 
@@ -12,7 +12,7 @@ SGI is recommended for administrators who seek to frequently change configuratio
 
 ## Installation
 
-To install SGI, simply download the latest release from [here](https://sgrewritten.org/interfaces) and drag/drop it into your instance's plugins folder as you would any other plugin. SGI will take care of importing all existing stargate data, and will create a StargateCustomizations subfolder containing a `config.yml` and a `format.yml`.
+To install SGI, simply download the latest release from [here](https://sgrewritten.org/interfaces) and drag/drop it into your instance's plugins folder as you would any other plugin. SGI will take care of importing all existing stargate data, and will create a StargateInterfaces subfolder containing a `config.yml` and a `format.yml`.
 
 ### `config.yml`
 
@@ -50,8 +50,8 @@ These tweaks are purely aesthetic, are explained in comments, and are (in our op
 
 `/sgi style set {gate/global/material/network/portal} {name/ID/facing} {all/background/pointer/text} <hex/dyecolor>` (default: `op`)<br>*Allows one to set a specified group of objects' signs' colours and/or highlights to a specific colour.*<br>*If hex/dyecolor is omitted, an in-game interface (colorbukkit) is used.*
 
-`/sgi style reset {gate/global/material/network/portal} {name/ID/facing} {all/background/pointer/text}` (default: `op`)<br>*Allows one to reset a specified group of objects' signs' colours and/or highlights to the server's defaults.*<br>
+`/sgi style reset {gate/global/material/network/portal} {name/ID/facing} {all/background/pointer/text}` (default: `op`)<br>*Allows one to revert a specified group of objects' signs' colours and/or highlights to the server's defaults (clears custom formatting affecting it/them).*<br>
 
 `/sgi style quickset <gate/global/material/network/portal> <all/background/pointer/text>` (default: `op`)<br>*A shortcut that allows one to set the colours and/or highlights of the portal you are looking at, or that of an entire group of which the portal you are looking at is a member of. Omitting the first argument defaults to portal; omitting the second argument defaults to all. An in-game interface (colorbukkit) is used to specify a color.*
 
-`/sgi style quickreset <gate/global/material/network/portal> <all/background/pointer/text>` (default: `op`)<br>*A shortcut that allows one to set the colours and/or highlights of the portal you are looking at, or that of an entire group of which the portal you are looking at is a member of. Omitting the first argument defaults to portal; omitting the second argument defaults to all.*
+`/sgi style quickreset <gate/global/material/network/portal> <all/background/pointer/text>` (default: `op`)<br>*A shortcut that allows one to set the colours and/or highlights of the portal you are looking at, or that of an entire group of which the portal you are looking at is a member of (clears custom formatting affecting it/them). Omitting the first argument defaults to portal; omitting the second argument defaults to all.*
