@@ -2,10 +2,12 @@ _The below are permission nodes; for more information, see [this](https://luckpe
 
 # Permission Presets
 The presets provided below are groupings of permission nodes that should satisfy most use cases.<br>
-> **If you require a full list of all possible permission nodes, see this [link](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/91d4475e49d4629f91a46b2ad33c23ca3ece90f2/src/main/resources/plugin.yml#L14-L314).**
+> **If you require a full list of all possible permission nodes, see this [link](https://raw.githubusercontent.com/stargate-rewritten/Stargate-Bukkit/nightly/src/main/resources/plugin.yml).**
 
 
 ## `sg.preset.user`
+> [!NOTE]
+>
 > Note that the user preset is granted to all users by default.<br>
 > If you would like to change that, [negate](https://luckperms.net/wiki/Permission-Commands#lp-usergroup-usergroup-permission-set-node-truefalse-context) the `sg.preset.user` node.
 
@@ -13,20 +15,26 @@ The presets provided below are groupings of permission nodes that should satisfy
 Users with this node are able to make use of all already-created, normal, stargates in the world.
 
 ## `sg.preset.gatemaker` (inherits user)
-> Note that the gatemaker preset is granted to all users by default.<br>
+> [!NOTE]
+>
+> The gatemaker preset is granted to all users by default.<br>
 > If you would like to change that, [negate](https://luckperms.net/wiki/Permission-Commands#lp-usergroup-usergroup-permission-set-node-truefalse-context) the `sg.preset.gatemaker` node.
 
 **This preset is intended to be given to players who will be making basic stargates for personal usage.**<br>
 Users with this node are able to create and destroy stargates on their own personal (username-based) network.
 
 ## `sg.preset.terminaluser` (inherits gatemaker)
-> ⚠️ NOT YET IMPLEMENTED!
+> [!IMPORTANT]
+>
+> **Terminals are not yet implemented!**
 
 **This preset is intended to be given to players who may wish to connect to an already-made terminal.**<br>
 Users with this node are able to connect to gates on the main terminal network.
 
 ## `sg.preset.terminalmaker` (inherits terminaluser)
-> ⚠️ NOT YET IMPLEMENTED!
+> [!IMPORTANT]
+>
+> **Terminals are not yet implemented!**
 
 **This preset is intended to be given to any staff who will be involved in making / administrating a terminal system in spawn.**<br>
 Users with this node are able to create new portals on the main terminal network.
