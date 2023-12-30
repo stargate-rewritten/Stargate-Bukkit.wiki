@@ -26,15 +26,13 @@ By default, they are available to users with the `sg.preset.builder` node.
 > > ```
 
 > [!NOTE]<br>This flag is incompatible with the `A` flag.
->
-> This flag destroys the portal on which the flag was applied, after a set period of time.
 
 The `C` flag keeps a portal's iris open for a specified amount of time.
 
 If a short period of time is specified, this effectively results in a longer portal cooldown.<Br>If a long period of time is specified, this effectively results in a temporary `A` portal every time this is activated.
 
 ## Self [D]estruct
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
