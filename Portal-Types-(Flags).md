@@ -1,3 +1,5 @@
+[TOC]
+
 ## [A]lways-On
 
 Always-on gates are always active; that is to say, they will always display their traversable material.<br>
@@ -31,6 +33,8 @@ The `C` flag keeps a portal's iris open for a specified amount of time.
 
 If a short period of time is specified, this effectively results in a longer portal cooldown.<Br>If a long period of time is specified, this effectively results in a temporary `A` portal every time this is activated.
 
+The `D` flag is most often used in towny settings, or for creating various events.
+
 ## Self [D]estruct
 > [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
 
@@ -49,21 +53,53 @@ This flag destroys the portal on which the flag was applied, after a set period 
 
 Note that the gate is not physically destroyed, but rather, is deactivated. <br>Also, note that this action will occur regardless of chunk loading.
 
+The `D` flag is most often used in PVP settings, or for creating various events.
+
 ## [E]lectrified
 
-`🧩 Add-on` `⛔ Not Yet Implemented`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
+> [!NOTE]<br>This flag is incompatible with the `A` flag.
+
+Gates with this flag may be activated with Redstone current (instead of a button).<br>One pulse of current delivered to any block of the gate's frame will activate it; a second pulse will deactivate it.
+
+> [!WARNING]<br>Due to some limitations in the API, certain methods of delivering redstone current (block update power, zero tick signals, delivering through blocks, etc. are not currently supported). This will likely be revisited in the future.
+
 ## [F]ree
 By default, players using Free gates will not be charged the `usageCost` specified in the config.
 
 Generally, free gates are used for server utilities.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## [G]enerate
-`🧩 Add-on` `⛔ Not Yet Implemented`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
+> [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
+>
+> > `{x,y,z}` entered on a portal sign's destination line.<br>With x, y, and z representing [Minecraft coordinates](https://minecraft.wiki/w/Coordinates).
+> >
+> > For example, the following is a valid portal sign combining the A flag, the B flag, and the G flag:
+> >
+> > ```
+> > Origin
+> > {3922,120,-32033}
+> > Network
+> > ABG
+> > ```
+
+> [!NOTE]<br>> This flag is incompatible with the `R` flag.
+
+This flag specifies a fixed portal to a specific location.<br>Stargate will construct and activate the destination portal.
+
+`G` Gates are intended to provide a mechanic for quick travel across vast distances to explored destinations.<br>As such, it is mainly intended for use in creative servers.
+
 ## [H]idden
+> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche. As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
 Hidden gates do not appear on the sign interfaces of networked portals on their network.
 
 Generally, the hidden flag is used on various networks to hide fixed gates or infrequently used portals.<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
+
 ## [I]nterserver
 A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network! `i` gates work on Waterfall and Bungee proxies, and require a remote relational database to function.
 
@@ -72,19 +108,26 @@ To connect to it, use normal syntax; just be cognizant that `i` portals will onl
 
 Generally, `i` portals are used to link server utilities across a network.<br>
 By default, they are available to users with the `sg.preset.builder` node.
-## J
-`🟢 Unused`
+
+## [J]ump
+`🧩 Add-on` `⛔ Not Yet Documented`
+
 ## K
 `🟢 Unused`
+
 ## [L]ibrary
 `🧩 Add-on` `⛔ Not Yet Implemented`
+
 ## M
 `🟢 Unused`
 ## [N]o Network
+>  [!WARNING]<br>> This flag fulfils legacy behaviour and is quite niche. As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
 No-Network gates are normal gates, with normal networks -- the only difference is that the network is hidden on the sign.
 
 `n` portals used rarely; sometimes in spawns, and sometimes in maze-like minigames.<br>
 By default, they are available to users with the `sg.preset.builder` node.
+
 ## T[O]ggle
 `⛔ Not Yet Implemented`
 ## [P]rivate
@@ -94,6 +137,8 @@ Other users will not be able to activate private gates; additionally, they will 
 Generally, private gates are used on personal networks for private utilities (farms, bases, etc.).<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [Q]uiet
+>  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche. As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
 By default, whenever a player interacts with a stargate, certain messages are sent to chat.<br>
 For example, "Gate Destroyed", "Gate Created", "Teleported", etc.
 
@@ -105,7 +150,10 @@ When a user enters a random gate, the gate will choose a random gate on its netw
 
 Generally, random gates are used for RTP systems, build showcases, and minigames.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
+
 ## Force-[S]hown
+> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche. As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
 Certain types of portals are inaccessible and/or hidden to normal users.<br>
 These include gates with the `P` flag and the `H` flag.
 
@@ -116,9 +164,10 @@ By default, they are available to users with the `sg.preset.moderator` node.
 ## [T]erminal
 `⛔ Not Yet Implemented`
 ## Legacy B[U]ngee 
-`⚠️ Deprecated`<br>
-Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation.<br>
-The `u` flag is very antiquated, and uses a completely different sign format that is disparate to all other flags and gates in this plugin.
+> [!CAUTION]<br>`⚠️ Deprecated`
+>
+> Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation.<br>
+> The `u` flag is very antiquated, and uses a completely different sign format that is disparate to all other flags and gates in this plugin.
 
 `u` portals can be made with the following sign formatting.<br>
 Note that they can not connect to any other stargate portal, with the sole exception being another `u` gate.
@@ -134,9 +183,15 @@ FLAGS
 
 By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
-`🧩 Add-on` `⛔ Not Yet Implemented`
-## W
-`🟢 Unused`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+
+This flag hides the portal's sign interface; it will simply appear as an air block.<br>Right clicking the block within the frame, where the block should be, will cause the sign (or an alternative interface, depending on configuration) to appear. It is also possible to control V gates using the dial command in the [Stargate Interfaces Module](sgrewritten.org/interfaces).
+
+This flag is usually used for aesthetic purposes (setting a stargate flush into a wall).<br>In effect, it is a more drastic (yet more effective) version of the core's `B` flag.
+
+## [W]orld
+`🧩 Add-on` `⛔ Not Yet Documented`
+
 ## X
 `🟢 Unused`
 ## Y
