@@ -19,10 +19,10 @@ Having said that, we also support several other platforms; downloads for them ca
 
 **Edition**|Status|**Supported MC Versions**|**Platform**|**Link**
 :-----|:-----|:-----|:-----|------
-**Stargate-Rewritten**|🔵 [ALPHA](rewritten.org/rewrite)|`1.17+`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/discord)
+**Stargate-Rewritten**|🔵 [ALPHA](https://sgrewritten.org/rewrite)|`1.17+`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/discord)
 **Stargate-Unwritten**|:black_circle: PRE-ALPHA|`1.20.4+`|[Forge](https://neoforged.net/), [Fabric](https://fabricmc.net/), [Sponge](spongepowered.org), [Minestom](https://minestom.net/)|[Link](sgrewritten.org/WIP)
-**Stargate-Bukkit**|🟡 [FROZEN RELEASE](sgrewritten.org/legacy)|`1.17-1.20.4`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/download)
-**Stargate-ESR**| 🟡 [EXTENDED SERVICE](sgrewritten.org/esr)  |`<1.16.5`|[Bukkit/Spigot/Paper](https://papermc.io/downloads/all)|[Link](sgrewritten.org/esr)
+**Stargate-Bukkit**|🟡 [FROZEN RELEASE](https://sgrewritten.org/legacy)|`1.17-1.20.4`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/download)
+**Stargate-ESR**| 🟡 [EXTENDED SERVICE](https://sgrewritten.org/esr) |`<1.16.5`|[Bukkit/Spigot/Paper](https://papermc.io/downloads/all)|[Link](sgrewritten.org/esr)
 **Stargate-Sponge**|🟠 DEPRECATED|`1.11-1.12.2`|[Sponge](https://spongepowered.org/downloads/spongevanilla?minecraft=1.12.2)|[Link](https://ore.spongepowered.org/pie_flavor/Stargate)
  **Stargate-hMod**      |🔴 END OF LIFE|`Alpha v1.2.0_02 - Beta 1.1_02`|[Hmod](http://hey0.net/minecraft/)|[Link](https://github.com/stargate-bukkit/Stargate-Hmod/tags)
 
@@ -41,8 +41,8 @@ If you would like to make use of more complicated cross-server gates (`i`), you 
 For more information about setting up such a database, see this guide on [installing](https://dev.mysql.com/doc/refman/5.7/en/installing.html) and [using](https://dev.mysql.com/doc/refman/5.7/en/tutorial.html) mysql.
 
 ## Add-ons
-Stargate's core adheres to a strict [design philosophy](sgrewritten.org/philosophy); some potentially interesting features are not present in the core, and have instead been implemented in official modules. Additionally, over time, some developers have made their own addons within the stargate ecosystem.
+Stargate's core adheres to a strict [design philosophy](https://sgrewritten.org/philosophy); some potentially interesting features are not present in the core, and have instead been implemented in official modules. Additionally, over time, some developers have made their own addons within the stargate ecosystem.
 
-> **A list of Modules and Addons for Stargate may be found [here](sgrewritten.org/addons)!**
+> **A list of Modules and Addons for Stargate may be found [here](https://sgrewritten.org/addons)!**
 >
 > To install an addon/module, simply take the addon/module's jar and put it in your plugins folder.<br>The addon/module and Stargate should do the rest, but note that there may be some addon/module config files.

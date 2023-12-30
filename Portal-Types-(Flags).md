@@ -12,7 +12,7 @@ Backwards gates are functionally backwards; when exiting at a backwards gate, us
 Generally, backwards gates are used in spawns and server-builds as a way to hide signs.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 ## [C]ountdown
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**`
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**`
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
@@ -34,7 +34,7 @@ If a short period of time is specified, this effectively results in a longer por
 The `D` flag is most often used in towny settings, or for creating various events.
 
 ## Self [D]estruct
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
@@ -55,7 +55,7 @@ The `D` flag is most often used in PVP settings, or for creating various events.
 
 ## [E]lectrified
 
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 > [!NOTE]<br>This flag is incompatible with the `A` flag.
 
@@ -69,7 +69,7 @@ By default, players using Free gates will not be charged the `usageCost` specifi
 Generally, free gates are used for server utilities.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
 ## [G]enerate
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
@@ -91,7 +91,7 @@ This flag specifies a fixed portal to a specific location.<br>Stargate will cons
 `G` Gates are intended to provide a mechanic for quick travel across vast distances to explored destinations.<br>As such, it is mainly intended for use in creative servers.
 
 ## [H]idden
-> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 Hidden gates do not appear on the sign interfaces of networked portals on their network.
 
@@ -108,7 +108,7 @@ Generally, `i` portals are used to link server utilities across a network.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 
 ## [J]ump
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
@@ -141,7 +141,7 @@ This portal will randomly generate a destination portal somewhere in the world.<
 `🟢 Unused`
 
 ## [N]o Network
->  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+>  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 No-Network gates are normal gates, with normal networks -- the only difference is that the network is hidden on the sign.
 
@@ -157,7 +157,7 @@ Other users will not be able to activate private gates; additionally, they will 
 Generally, private gates are used on personal networks for private utilities (farms, bases, etc.).<br>
 By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [Q]uiet
-> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 By default, whenever a player interacts with a stargate, certain messages are sent to chat.<br>
 For example, "Gate Destroyed", "Gate Created", "Teleported", etc.
@@ -172,7 +172,7 @@ Generally, random gates are used for RTP systems, build showcases, and minigames
 By default, they are available to users with the `sg.preset.moderator` node.
 
 ## Force-[S]hown
-> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 Certain types of portals are inaccessible and/or hidden to normal users.<br>
 These include gates with the `P` flag and the `H` flag.
@@ -202,9 +202,9 @@ FLAGS
 
 By default, they are available to users with the `sg.preset.builder` node.
 ## In[V]isible
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
-This flag hides the portal's sign interface; it will simply appear as an air block.<br>Right clicking the block within the frame, where the block should be, will cause the sign (or an alternative interface, depending on configuration) to appear. It is also possible to control V gates using the dial command in the [Stargate Interfaces Module](sgrewritten.org/interfaces).
+This flag hides the portal's sign interface; it will simply appear as an air block.<br>Right clicking the block within the frame, where the block should be, will cause the sign (or an alternative interface, depending on configuration) to appear. It is also possible to control V gates using the dial command in the [Stargate Interfaces Module](https://sgrewritten.org/interfaces).
 
 This flag is usually used for aesthetic purposes (setting a stargate flush into a wall).<br>In effect, it is a more drastic (yet more effective) version of the core's `B` flag.
 

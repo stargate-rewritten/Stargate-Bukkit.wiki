@@ -30,7 +30,7 @@ When formatting a gate's sign, SG will take these settings into account.
 
 #### `color`
 
-The `color` option is used to specify a [ChatColor](sgrewritten.org/colorNames) to be used by most text on most signs.<br>Stargate will subtly adjust this colour to ensure readability regardless of sign material.
+The `color` option is used to specify a [ChatColor](https://sgrewritten.org/colorNames) to be used by most text on most signs.<br>Stargate will subtly adjust this colour to ensure readability regardless of sign material.
 
 For example, specifying AQUA will result in dark blue text on light signs such as birch, and light blue text on dark signs such as dark oak.
 
