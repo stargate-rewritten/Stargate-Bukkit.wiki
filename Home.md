@@ -8,12 +8,8 @@
 
 **The original, and still the best, transportation solution for the [Bukkit](https://docs.papermc.io/paper) ecosystem!**<br>A Minecraft [Spigot](https://www.spigotmc.org/wiki/spigot/)/[Paper](https://github.com/PaperMC/Paper) plugin facilitating player interactions through interconnection.
 
-| **:desktop_computer: [Website](https://sgrewritten.org)** | **:arrow_down: [Downloads](https://sgrewritten.org/download)** | **:speaking_head: [Support](https://sgrewritten.org/discord)** |
-| --------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-
-
-
-> **🧩 [Addons](https://sgrewritten.org/addons)**<br>**🔖[Editions](https://https://github.com/stargate-rewritten/Stargate-Bukkit/wiki/Installation-Guide)**
+| **:desktop_computer: [Website](https://sgrewritten.org)** | **:arrow_down: [Downloads](https://sgrewritten.org/download)** | **:speaking_head: [Support](https://sgrewritten.org/discord)** | 🧩 [Addons](https://sgrewritten.org/addons) | 🔖[Editions](https://https://github.com/stargate-rewritten/Stargate-Bukkit/wiki/Installation-Guide) |
+| --------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------ | ------------------------------------------------------------ |
 
 ## Features
 
