@@ -144,7 +144,7 @@ On occasion, a server will publish their gate library for free as a gate-pack.
 
 To install a gate pack, simply download the applicable zip from the list below and extract it into your gates folder.<br>
 
->  [!CAUTION]
+>  [!WARNING]
 >
 > The existing gatepack format is informal, poorly defined, and was inherited from legacy.<br>A complete overhaul is planned in the future, but until then, this feature may not be all that useful.
 

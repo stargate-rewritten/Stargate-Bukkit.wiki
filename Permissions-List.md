@@ -28,7 +28,7 @@ Users with this node are able to make use of all already-created, normal, starga
 Users with this node are able to create and destroy stargates on their own personal (username-based) network.
 
 ## `sg.preset.terminaluser` (inherits gatemaker)
-> [!CAUTION]
+> [!WARNING]
 >
 > **Terminals are not yet implemented!**
 
@@ -36,7 +36,7 @@ Users with this node are able to create and destroy stargates on their own perso
 Users with this node are able to connect to gates on the main terminal network.
 
 ## `sg.preset.terminalmaker` (inherits terminaluser)
-> [!CAUTION]
+> [!WARNING]
 >
 > **Terminals are not yet implemented!**
 

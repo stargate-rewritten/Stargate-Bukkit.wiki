@@ -5,7 +5,7 @@ Modern SG releases are designed to be as intuitive as possible; simply drag and 
 
 Having said that, we also support several other platforms; downloads for them can be found below:
 
->  [!WARNING]
+>  [!CAUTION]
 >
 > This documentation is ONLY for the Stargate-Rewritten edition!<br>Other editions will likely have different features and may or may not be compatible.
 
