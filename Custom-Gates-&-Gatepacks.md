@@ -22,6 +22,11 @@ X*.X
  XX
 ```
 #### Gate Materials
+
+> [!TIP]
+>
+> A list of common traversable materials is maintained [here](sgrewritten.org/traversables).
+
 The `Gate Materials` section accepts any entry from [this list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), and has four components:
 1. The `portal-open` material (aka the *traversable* material).
 2. The `portal-closed` material (aka the *iris* material).
