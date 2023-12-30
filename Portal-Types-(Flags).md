@@ -112,18 +112,20 @@ By default, they are available to users with the `sg.preset.builder` node.
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
-> > > `J[#]` entered on a portal sign's flags line.<br>The brackets contain a distance from the portal, in blocks, within which destinations are valid for random selection.
-> > >
-> > > For example, the following is a valid portal sign combining the A flag, the B flag, and the J flag:
-> > >
-> > > ```
-> > > Origin
-> > > Destination
-> > > AJ[2500]B
-> > > ```
+> > `J[#]` entered on a portal sign's flags line.<br>The brackets contain a distance from the portal, in blocks, within which destinations are valid for random selection.
 > >
+> > For example, the following is a valid portal sign combining the A flag, the B flag, and the J flag:
+> >
+> > ```
+> > Origin
+> > 
+> > Network
+> > AJ[2500]B
+> > ```
 
-> [!TIP]<br>For large distances, exponentials may be used.<br>For instance, `J[10000000000]` may be represented as `J[10^10]`
+>  [!TIP]<br>For large distances, exponentials may be used.<br>For instance, `J[10000000000]` may be represented as `J[10^10]`
+
+> [!NOTE]<br>This flag is incompatible with fixed gates.
 
 This portal will randomly generate a destination portal somewhere in the world.<br>SGM's config may be used to determine if the destination portal is physical, if it is permanent, and where it goes.
 
