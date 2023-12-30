@@ -123,7 +123,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 > > > ```
 > >
 
-> [!TIP]<br>For large distances, exponentials may be used.<br>For instance, `J[10000000000]` may be represented as J[10^10]
+> [!TIP]<br>For large distances, exponentials may be used.<br>For instance, `J[10000000000]` may be represented as `J[10^10]`
 
 This portal will randomly generate a destination portal somewhere in the world.<br>SGM's config may be used to determine if the destination portal is physical, if it is permanent, and where it goes.
 
@@ -137,6 +137,7 @@ This portal will randomly generate a destination portal somewhere in the world.<
 
 ## M
 `🟢 Unused`
+
 ## [N]o Network
 >  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
 
