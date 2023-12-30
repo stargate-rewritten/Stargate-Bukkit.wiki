@@ -5,9 +5,9 @@ Via the plugin's [API](https://sgrewritten.org/api), it is possible to for devel
 
 | Name | Status | Website | Description |
 |:-------------:|:--------:|:----------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| **Stargate-Interfaces** | Alpha | 📤[Download](https://sgrewritten.org/interfaces)<br>📑[Docs](https://sgrewritten.org/infosgi) | **Allows players to interact with Stargates outside the immediate confines of gameplay.**<br>Key features: *Complete control of Stargate through chat commands, books, and other UIs.* |
-| **Stargate-Mechanics** | Alpha | 📤[Download](https://sgrewritten.org/mechanics)<br>📑[Docs](https://sgrewritten.org/infoSGM) | **Adds less intuitive (or perhaps less immersive) gate types, flags, and behaviours.** <br>Key features: *Additional niche, generative, and extended portal flags, and novel gameplay.* |
-| **Stargate-Customizations** | Alpha | 📤[Download](https://sgrewritten.org/customizations)<br>📑[Docs](https://sgrewritten.org/infoSGC) | **At the cost of configuration intuitiveness, adds a plethora of cosmetic options.** <br>Key features: *Config and webUI controlled, highly granular, sign/gate colouring and theming.* |
+| **Stargate-Interfaces** | Alpha | [Download](https://sgrewritten.org/interfaces)<br>[Docs](https://sgrewritten.org/infosgi) | **Allows players to interact with Stargates outside the immediate confines of gameplay.**<br>Key features: *Complete control of Stargate through chat commands, books, and other UIs.* |
+| **Stargate-Mechanics** | Alpha | [Download](https://sgrewritten.org/mechanics)<br>[Docs](https://sgrewritten.org/infoSGM) | **Adds less intuitive (or perhaps less immersive) gate types, flags, and behaviours.** <br>Key features: *Additional niche, generative, and extended portal flags, and novel gameplay.* |
+| **Stargate-Customizations** | Alpha | [Download](https://sgrewritten.org/customizations)<br>[Docs](https://sgrewritten.org/infoSGC) | **At the cost of configuration intuitiveness, adds a plethora of cosmetic options.** <br>Key features: *Config and webUI controlled, highly granular, sign/gate colouring and theming.* |
 
 # Community Addons
 > Community-contributed software written using Stargate's extensive [API](https://sgrewritten.org/bukkit-developer-docs/net/TheDgtl/Stargate/api/StargateAPI.html).
