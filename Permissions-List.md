@@ -1,7 +1,11 @@
-_The below are permission nodes; for more information, see [this](https://luckperms.net/wiki/Usage#permission)._
+> [!TIP]
+>
+> The below are permission nodes; for more information, see [this](https://luckperms.net/wiki/Usage#permission).
 
 # Permission Presets
 The presets provided below are groupings of permission nodes that should satisfy most use cases.<br>
+> [!IMPORTANT]
+>
 > **If you require a full list of all possible permission nodes, see this [link](https://raw.githubusercontent.com/stargate-rewritten/Stargate-Bukkit/nightly/src/main/resources/plugin.yml).**
 
 
@@ -24,7 +28,7 @@ Users with this node are able to make use of all already-created, normal, starga
 Users with this node are able to create and destroy stargates on their own personal (username-based) network.
 
 ## `sg.preset.terminaluser` (inherits gatemaker)
-> [!IMPORTANT]
+> [!CAUTION]
 >
 > **Terminals are not yet implemented!**
 
@@ -32,7 +36,7 @@ Users with this node are able to create and destroy stargates on their own perso
 Users with this node are able to connect to gates on the main terminal network.
 
 ## `sg.preset.terminalmaker` (inherits terminaluser)
-> [!IMPORTANT]
+> [!CAUTION]
 >
 > **Terminals are not yet implemented!**
 
