@@ -1,7 +1,7 @@
 Stargate can be configured through three files:
 
 # `config.yml`
-The `config.yml` file can be found by default in the Stargate folder; a copy of it can also be found [here](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/dev/src/main/resources/config.yml).<br>
+The `config.yml` file can be found by default in the Stargate folder; a copy of the most recent version can be found [here](https://raw.githubusercontent.com/stargate-rewritten/Stargate-Bukkit/nightly/src/main/resources/config.yml).<br>
 
 **This file is intended to be of use to all administrators, and as such, it has been thoroughly commented for ease-of-use.**<br>
 **For settings that can be especially complex, the below info can be used in addition to the comments mentioned above**. 
@@ -20,20 +20,37 @@ If this setting is not blank, stargate will instead send any such funds to the s
 Currently, SG uses Vault, and as such, the bank account should be a UUID.<br>
 [In future](https://github.com/stargate-bukkit/Stargate-Bukkit/issues/89), other economy APIs will be supported, and as such, string-based bank accounts will be supported.
 
-### signStyle
-When formatting a gate's sign, SG will take these settings into account. <br>
+### signFormatting
 
-The `defaultForeground` colour is used for most text printed on a bright sign (i.e. JUNGLE, OAK, BIRCH, & ACACIA).<br>
-The `defaultBackground` colour is used for most text printed on a light sign (i.e. DARK_OAK, CRIMSON, WARPED, & SPRUCE).
+>  [!NOTE]
+>
+> The [SG-Customizations](https://sgrewritten.org/customizations) [module](https://sgrewritten.org/addons) provides a more robust style and configuration system.<Br>If you find that `signFormatting` gets ignored, check the value of StargateCustomizations/config.yml (if it exists).
 
-The `pointer` style specifies the colours of the `-``-` and `>``<` characters used to show the current gate and its destination.<br>
-The `listing` style specifies if, and how, gates are listed on networked gates depending on their primary category (determined by flags).
+When formatting a gate's sign, SG will take these settings into account.
 
-Gate colours are determined [in pairs](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/91d4475e49d4629f91a46b2ad33c23ca3ece90f2/src/main/java/net/TheDgtl/Stargate/network/portal/formatting/LineColorFormatter.java#L155-L160), and take into account the brightness of a their sign.<br>
-`B` gates list in purple, `S` gates list in cyan, `H` gates list in yellow, `F` gates list in green, `P` gates list in red, and `I` gates list in pink.
+#### `color`
 
-The below graphic can be used when determining your desired style; note that colours have been exaggerated to add clarity.<br>
-<img src="https://i.imgur.com/I6yyERw.png" alt="Stargate signStyle pointer and listing guide image" width="80%" />
+The `color` option is used to specify a [ChatColor](sgrewritten.org/colorNames) to be used by most text on most signs.<br>Stargate will subtly adjust this colour to ensure readability regardless of sign material.
+
+For example, specifying AQUA will result in dark blue text on light signs such as birch, and light blue text on dark signs such as dark oak.
+
+#### `pointer`
+
+The `pointer` option is used to specify how SG accentuates a player's active or selected destination.<br>Currently, Stargate's core supports three pointer colour themes/styles.
+
+1.  Regardless of circumstance, all text on the sign (including pointers) will revert to `color` (specified above).
+
+2.  When scrolling, pointers will adopt colours indicating the destination portal type (flags on the destination portal).
+
+3.  When scrolling, pointers will always adopt a colour slightly offset from the rest of the text, as to ensure emphasis.
+
+
+
+
+
+Gate flags with colours are listed in [this file](https://raw.githubusercontent.com/stargate-rewritten/Stargate-Bukkit/nightly/src/main/resources/colors/flagColors.properties).
+
+<img src="./assets/SignFormats.png" alt="SignFormats" style="zoom: 18%;" />
 
 
 ### disableCustomColoredNames
@@ -68,8 +85,9 @@ If you manually write certain keys at the end of your file, you can access some 
 When interacting with these properties, it is generally assumed that you already know what you are doing.<br>
 These keys are poorly documented; if you don't already know what one does, you probably shouldn't be using it.
 
-Documentation: [View Source Code](https://github.com/stargate-rewritten/Stargate-Bukkit/blob/dev/src/main/java/net/TheDgtl/Stargate/config/ConfigurationOption.java)<br>
+Documentation: [View Source Code](https://raw.githubusercontent.com/stargate-rewritten/Stargate-Bukkit/nightly/src/main/java/org/sgrewritten/stargate/api/config/ConfigurationOption.java) *(Advanced keys end in `true`)*<br>
 Possible Key Values:
+
 ```yaml
 #Currently Implemented
 legacyBungeeNetwork:
