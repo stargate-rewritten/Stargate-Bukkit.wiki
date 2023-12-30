@@ -85,7 +85,7 @@ Note that there are circumstances wherein certain features that violate a Philos
 ### SG-Mechanics
 
 > **If a feature is only useful to a small subset of users, difficult to explain, and/or *unintuitive*;**  
-> **Provided the feature is also *immersive*, it belongs in the [Stargate-Mechanics](https://github.com/stargate-rewritten/Stargate-Mechanics) Module**.
+> **Provided the feature is also *immersive*, it belongs in the [Stargate-Mechanics](sgrewritten.org/mechanics) Module**.
 
 ## Ensuring Immersive Gameplay
 
@@ -96,7 +96,7 @@ Note that there are circumstances wherein certain features that violate a Philos
 ### SG-Interfaces
 
 > **If a feature *breaks gameplay immersion*, but is also useful or facilitiates a requested use case**;  
-> **Provided the feature is also *intuitive*, it belongs in the [Stargate-Interfaces](https://github.com/stargate-rewritten/Stargate-Interfaces) Module**.
+> **Provided the feature is also *intuitive*, it belongs in the [Stargate-Interfaces](sgrewritten.org/interfaces) Module**.
 
 ## Ensuring a Weildy Admin Experience
 
@@ -107,4 +107,4 @@ Note that there are circumstances wherein certain features that violate a Philos
 ### SG-Customisations
 
 > **If a *control* customises or tweaks useful behaviour, but requires an editor or extra .yml file**;  
-> **Provided adequate documentation / intuition, it belongs in the [Stargate-Customisations](https://github.com/stargate-rewritten/Stargate-Customizations) module**
+> **Provided adequate documentation / intuition, it belongs in the [Stargate-Customisations](sgrewritten.org/customizations) module**
