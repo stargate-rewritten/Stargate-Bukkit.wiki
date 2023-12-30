@@ -1,18 +1,30 @@
 # First-time installations
 ## Core Plugin
 Modern SG releases are designed to be as intuitive as possible; simply drag and drop a Stargate `.jar` into your plugins folder.<br>
-**Our flagship edition of Stargate is available for the Bukkit/Spigot/Paper ecosystem; downloads for it can be found [here](https://www.spigotmc.org/resources/stargate.87978/history).**
+**Our flagship edition of Stargate is available for the Bukkit/Spigot/Paper ecosystem; downloads for it can be found [here](https://sgrewritten.org/download).**
 
 Having said that, we also support several other platforms; downloads for them can be found below:
-**Status**|**Supported MC Versions**|**Platform**|**Link**
-:-----|:-----|:-----|:-----
-**Release Candidate**|`1.15+`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](https://www.spigotmc.org/resources/stargate.87978/history)
-**[Long Term Support](https://en.wikipedia.org/wiki/Long-term_support)**|`1.9.0-1.14.4`|[Bukkit/Spigot/Paper](https://pastebin.com/Tdm5nYzA)|[Link](https://github.com/PseudoKnight/Stargate-Bukkit/releases)
-**[Long Term Support](https://en.wikipedia.org/wiki/Long-term_support)**|`1.11-1.12.2`|[Sponge](https://www.spongepowered.org/downloads/spongevanilla)|[Link](https://ore.spongepowered.org/pie_flavor/Stargate)
-[End of Life](https://en.wikipedia.org/wiki/End-of-life_product)|`Beta 1.2 - 1.8.9`|[Bukkit/Spigot/Paper](https://papermc.io/api/v2/projects/paper/versions/1.8.8/builds/444/downloads/paper-1.8.8-444.jar)|[Link](https://github.com/TheDgtl/Stargate-Bukkit)
-[End of Life](https://en.wikipedia.org/wiki/End-of-life_product)|`Alpha v1.2.0_02 - Beta 1.1_02`|[Hmod](http://hey0.net/minecraft/)|[Link](https://github.com/stargate-bukkit/Stargate-Hmod/tags)
-[Pre-Alpha](https://en.wiktionary.org/wiki/pre-alpha_version)|`N/A`|[Forge](https://files.minecraftforge.net/net/minecraftforge/forge/)|Link
-[Pre-Alpha](https://en.wiktionary.org/wiki/pre-alpha_version)|`N/A`|[Pocketmine-MP](http://www.pocketmine.net/)|Link
+
+>  [!WARNING]
+>
+> This documentation is ONLY for the Stargate-Rewritten edition!<br>Other editions will likely have different features and may or may not be compatible.
+
+> [!TIP]
+>
+> Stargate-Rewritten has an importer capable of handling data from all bukkit-compatible stargate plugins made since 2013.<br>If you have old data, try swapping out your stargate folder with a copy of your old one and seeing what happens!
+>
+> > [!NOTE]
+> >
+> > Your old permissions (`stargate.<>`) will be handled where possible; it is, however, strongly advised to upgrade to the the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)).
+
+**Edition**|Status|**Supported MC Versions**|**Platform**|**Link**
+:-----|:-----|:-----|:-----|------
+**Stargate-Rewritten**|🔵 [ALPHA](rewritten.org/rewrite)|`1.17+`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/discord)
+**Stargate-Unwritten**|:black_circle: PRE-ALPHA|`1.20.4+`|[Forge](https://neoforged.net/), [Fabric](https://fabricmc.net/), [Sponge](spongepowered.org), [Minestom](https://minestom.net/)|[Link](sgrewritten.org/WIP)
+**Stargate-Bukkit**|🟡 [FROZEN RELEASE](sgrewritten.org/legacy)|`1.17-1.20.4`|[Bukkit/Spigot/Paper](https://papermc.io/downloads)|[Link](sgrewritten.org/download)
+**Stargate-ESR**| 🟡 [EXTENDED SERVICE](sgrewritten.org/esr)  |`<1.16.5`|[Bukkit/Spigot/Paper](https://papermc.io/downloads/all)|[Link](sgrewritten.org/esr)
+**Stargate-Sponge**|🟠 DEPRECATED|`1.11-1.12.2`|[Sponge](https://spongepowered.org/downloads/spongevanilla?minecraft=1.12.2)|[Link](https://ore.spongepowered.org/pie_flavor/Stargate)
+ **Stargate-hMod**      |🔴 END OF LIFE|`Alpha v1.2.0_02 - Beta 1.1_02`|[Hmod](http://hey0.net/minecraft/)|[Link](https://github.com/stargate-bukkit/Stargate-Hmod/tags)
 
 ### Setup
 Restart your server after installing the plugin; a config.yml file will appear in the "Stargate" folder of your plugins directory.<br>
@@ -29,35 +41,8 @@ If you would like to make use of more complicated cross-server gates (`i`), you 
 For more information about setting up such a database, see this guide on [installing](https://dev.mysql.com/doc/refman/5.7/en/installing.html) and [using](https://dev.mysql.com/doc/refman/5.7/en/tutorial.html) mysql.
 
 ## Add-ons
-Several devs have made some add-ons to expand stargate's functionality; you can install them as you would any other plugin.<br>
-Most add-ons will create a `sg_addonName.yml` file in your StarGate folder, which you can use to configure their extra features.
+Stargate's core adheres to a strict [design philosophy](sgrewritten.org/philosophy); some potentially interesting features are not present in the core, and have instead been implemented in official modules. Additionally, over time, some developers have made their own addons within the stargate ecosystem.
 
-Major addons can be found here:
-
-**Status**|**Supported SG Versions**|**Name**|**Lead Author**|**Link**
-:-----|:-----|:-----|:-----|:-----
-**Beta**|`0.10.X`|SG-Dynmnap|Ghost-chu |[Link](https://github.com/stargate-bukkit/SG-Dynmap)
-**Beta**|`0.8.X`|SG-Methodscript|PseudoKnight |[Link](https://github.com/stargate-bukkit/SG-MethodScript)
-Alpha|`0.7.X`|SG-Command|EpicKnarvik97 |[Link](https://github.com/stargate-bukkit/SG-Command)
-Pre-Alpha|`NA`|SG-Extended|TBD |[Link](https://github.com/stargate-bukkit/SG-Extended)
-Pre-Alpha|`NA`|SG-Generation|TBD |[Link](https://github.com/stargate-bukkit/SG-Generation)
-Pre-Alpha|`NA`|SG-Towny|Pheotis |Link
-Pre-Alpha|`NA`|SG-PAPI|TBD |Link
-Pre-Alpha|`NA`|SG-EngineHub|TBD |[Link](https://github.com/stargate-bukkit/SG-EngineHub)
-
-# Upgrading previous installations.
-Modern versions of StarGate ship with a robust legacy conversion script! Your old gate data, settings, etc. will be imported!<br>
-Simply replace your old stargate.jar with a new one and restart your server; this works with the following products:
-
-**Level of Support**|**Product / Author**
-:-----|:-----
-Full|[EpicKnarvik97's Stargate Rewrite](https://git.knarcraft.net/EpicKnarvik97/Stargate)
-Full|[All Old Versions of the Stargate-Bukkit Project](https://github.com/stargate-bukkit/Stargate-Bukkit)
-Full|[PseudoKnight's Fork](https://github.com/PseudoKnight/Stargate-Bukkit)
-Partial|[Drakia's Original Port](https://github.com/TheDgtl/Stargate-Bukkit)
-Untested|[The Entire Drakia Ecosystem](https://github.com/stargate-bukkit/Stargate-Bukkit/network/members)
-Untested|[Pie_Flavour's Sponge Port]()
-Minimal (Settings Only)|[Dinnerbone's Original Stargate for Hmod](https://github.com/stargate-bukkit/Stargate-Hmod)
-
-Note that your old permissions (`stargate.<>`) will be handled wherever possible.<br>
-Having said that, we suggest upgrading to the new `sg.<>` permission system (found [here](https://github.com/stargate-bukkit/Stargate-Bukkit/wiki/Permissions-List)).
+> **A list of Modules and Addons for Stargate may be found [here](sgrewritten.org/addons)!**
+>
+> To install an addon/module, simply take the addon/module's jar and put it in your plugins folder.<br>The addon/module and Stargate should do the rest, but note that there may be some addon/module config files.
