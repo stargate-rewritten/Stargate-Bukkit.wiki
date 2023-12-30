@@ -84,7 +84,7 @@ By default, they are available to users with the `sg.preset.moderator` node.
 > > ABG
 > > ```
 
-> [!NOTE]<br>> This flag is incompatible with the `R` flag.
+> [!NOTE]<br>This flag is incompatible with the `R` flag.
 
 This flag specifies a fixed portal to a specific location.<br>Stargate will construct and activate the destination portal.
 
@@ -119,7 +119,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 ## M
 `🟢 Unused`
 ## [N]o Network
->  [!WARNING]<br>> This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
+>  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](sgrewritten.org/mechanics)!**
 
 No-Network gates are normal gates, with normal networks -- the only difference is that the network is hidden on the sign.
 
