@@ -99,6 +99,8 @@ Generally, the hidden flag is used on various networks to hide fixed gates or in
 By default, they are available to users with the `sg.preset.gatemaker` node.
 
 ## [I]nterserver
+> [!IMPORTANT]<br>Stargate now works with [the Velocity proxy](https://papermc.io/software/velocity), but depends on the [BungeeBark Plugin](https://modrinth.com/plugin/bungeebark) for now.<br>(To use Stargates across a Velocity proxy, BungeeBark must first be installed).
+
 A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network! `i` gates work on Waterfall and Bungee proxies, and require a remote relational database to function.
 
 Simply make any portal as you normally would, only this time, include the `i` flag.<br>
@@ -187,6 +189,8 @@ By default, they are available to users with the `sg.preset.moderator` node.
 > [!CAUTION]<br>`⚠️ Deprecated`
 >
 > Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation. The `u` flag is very antiquated, and uses a completely different sign format that is disparate to all other flags and gates in this plugin.
+
+> [!IMPORTANT]<br>Stargate now works with [the Velocity proxy](https://papermc.io/software/velocity), but depends on the [BungeeBark Plugin](https://modrinth.com/plugin/bungeebark) for now.<br>(To use Stargates across a Velocity proxy, BungeeBark must first be installed).
 
 `u` portals can be made with the following sign formatting.<br>
 Note that they can not connect to any other stargate portal, with the sole exception being another `u` gate.
