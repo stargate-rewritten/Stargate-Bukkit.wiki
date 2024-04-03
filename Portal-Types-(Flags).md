@@ -1,10 +1,13 @@
 ## [A]lways-On
 
+> [!NOTE]<br>This flag is incompatible with the `C`, `O`, and `E` flags (activation modifiers).
+
 Always-on gates are always active; that is to say, they will always display their traversable material.<br>
 Activators (buttons or coral) will not automatically be placed for Always-On gates..
 
 Generally, always-on gates are used in spawns and server-builds.<br>
 By default, they are available to users with the `sg.preset.builder` node.
+
 ## [B]ackwards
 Backwards gates are functionally backwards; when exiting at a backwards gate, users will teleport to the side opposite to the sign.<br>
 <img src="https://i.imgur.com/dhzDWEi.png" alt="B flag visualisation" width=50% />
@@ -25,7 +28,7 @@ By default, they are available to users with the `sg.preset.builder` node.
 > > FD[8d32m]B
 > > ```
 
-> [!NOTE]<br>This flag is incompatible with the `A` flag.
+> [!NOTE]<br>This flag is incompatible with the `A`, `O`, and `E` flags (activation modifiers).
 
 The `C` flag keeps a portal's iris open for a specified amount of time.
 
@@ -57,38 +60,86 @@ The `D` flag is most often used in PVP settings, or for creating various events.
 
 > [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
-> [!NOTE]<br>This flag is incompatible with the `A` flag.
+> [!NOTE]<br>This flag is incompatible with the `A`, `C`, and `O` flags (activation modifiers).
 
 Gates with this flag may be activated with Redstone current (instead of a button).<br>One pulse of current delivered to any block of the gate's frame will activate it; a second pulse will deactivate it.
 
 > [!WARNING]<br>Due to some limitations in the API, certain methods of delivering redstone current (block update power, zero tick signals, delivering through blocks, etc. are not currently supported). This will likely be revisited in the future.
 
 ## [F]ree
+> [!NOTE]<br>This flag is incompatible with the `P` flag.
+
 By default, players using Free gates will not be charged the `usageCost` specified in the config.
 
 Generally, free gates are used for server utilities.<br>
 By default, they are available to users with the `sg.preset.moderator` node.
+
 ## [G]enerate
 > [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
 > [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
 >
-> > `{x,y,z}` entered on a portal sign's destination line.<br>With x, y, and z representing [Minecraft coordinates](https://minecraft.wiki/w/Coordinates).
+> > The `Destination` represents a portal that does not already exist.<br>Activating this gate will construct a portal at location specified as follows:
 > >
-> > For example, the following is a valid portal sign combining the A flag, the B flag, and the G flag:
+> > `G{argument1;argument2;argument3}` 
+> >
+> > <u>Valid G arguments are as follows:</u>
+> >
+> > - If no arguments are present (ex. `G` or `G{}`), the destination is randomly generated within the borders of the origin portal's world.
+> > - {`integer`} Constrains the destination to a specified distance from the origin.
+> > - {`integer`,`integer`} Constrains the destination to specified x,z [coordinates](https://minecraft.wiki/w/Coordinates).
+> > - {`world_name`} Constrains the destination to a dimension.
+> > - {`r` [`relation`](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/opsummary.html) `integer`} Constrains the radius to a [set](https://en.wikipedia.org/wiki/Set-builder_notation) distance from the origin.
+> >   - For example, `r<100` forces the destination to generate within 100 blocks of the origin.
+> >   - For example, `50<r<150` forces the destination to generate at least 50 blocks away from, but within 150 blocks of, the origin.
+> >
+> > <u>If the destination line is empty (line 2)</u>
+> >
+> > - Activating the portal will generate a new destination, confined by any G arguments present.
+> > - If there is already a portal at the chosen destination, it will be connected to (no new gate will generate).
+>
+> Here are some examples of ***G syntax***:
+>
+> > This generates an always open, backwards, portal that connects to a specified location in the world:
 > >
 > > ```
 > > Origin
-> > {3922,120,-32033}
+> > Destination
 > > Network
-> > ABG
+> > ABG{28,53;world_name}
 > > ```
+> >
+> > 
+> >
+> > Every time this is activated, it will send the player randomly into a fresh location in the world, for free!:
+> >
+> > ```
+> > Origin
+> > 
+> > Network
+> > FG
+> > ```
+> >
+> > 
+> >
+> > Every time someone enters this portal, they will be sent at least 1000 blocks away, but not more than 20000 blocks away.
+> >
+> > ```
+> > Origin
+> > 
+> > Network
+> > AG{1000<r<20000}
+> > ```
+> >
+> > 
 
-> [!NOTE]<br>This flag is incompatible with the `R` flag.
+> [!NOTE]<br>Portal generation behaviour is determined by portal generation settings in Stargate Mechanics' folder.
 
-This flag specifies a fixed portal to a specific location.<br>Stargate will construct and activate the destination portal.
+> [!NOTE]<br>This flag is incompatible with the `J`, `R`, and `L` flags (selection modifiers).
 
-`G` Gates are intended to provide a mechanic for quick travel across vast distances to explored destinations.<br>As such, it is mainly intended for use in creative servers.
+This flag allows the user to generate a new portal at a remote destination.<br>Various arguments are available to constrain that destination; one can set up a `G` gate that is narrowed to specific coords, that randomly teleports players somewhere, or anywhere inbetween!
+
+`G` Gates are intended to provide a mechanic for quick travel across vast distances to specified destinations, or as a mechanic for users to leave spawn and enter a survival world.
 
 ## [H]idden
 > [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
@@ -101,6 +152,8 @@ By default, they are available to users with the `sg.preset.gatemaker` node.
 ## [I]nterserver
 > [!IMPORTANT]<br>Stargate works with [the Velocity proxy](https://papermc.io/software/velocity), but depends on the [BungeeBark Plugin](https://modrinth.com/plugin/bungeebark) for now.<br>(To use Stargates across a Velocity proxy, BungeeBark must first be installed).
 
+> [!NOTE]<br>This flag is incompatible with the `U` flag (scope modifiers).
+
 A brand new feature in SG Rewritten, Interserver gates leverage a new protocol to extend normal gate behaviour across your network! `i` gates work on Waterfall and Bungee proxies, and require a remote relational database to function.
 
 Simply make any portal as you normally would, only this time, include the `i` flag.<br>
@@ -110,28 +163,7 @@ Generally, `i` portals are used to link server utilities across a network.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 
 ## [J]ump
-> [!CAUTION]<br>This flag breaks part of the [design philosophy](https://sgrewritten.org/philosophy), and is therefore **part of the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
-
-> [!IMPORTANT]<br>This flag uses the following ***custom syntax***:
->
-> > `J[#]` entered on a portal sign's flags line.<br>The brackets contain a distance from the portal, in blocks, within which destinations are valid for random selection.
-> >
-> > For example, the following is a valid portal sign combining the A flag, the B flag, and the J flag:
-> >
-> > ```
-> > Origin
-> > 
-> > Network
-> > AJ[2500]B
-> > ```
-
->  [!TIP]<br>For large distances, exponentials may be used.<br>For instance, `J[10000000000]` may be represented as `J[10^10]`
-
-> [!NOTE]<br>This flag is incompatible with fixed gates.
-
-This portal will randomly generate a destination portal somewhere in the world.<br>SGM's config may be used to determine if the destination portal is physical, if it is permanent, and where it goes.
-
-`J` Gates are intended to provide a mechanic for users to leave spawn and enter a survival world.
+`🧩 Add-on` `⛔ Not Yet Implemented`
 
 ## K
 `🟢 Unused`
@@ -145,14 +177,21 @@ This portal will randomly generate a destination portal somewhere in the world.<
 ## [N]o Network
 >  [!WARNING]<br>This flag fulfils legacy behaviour and is quite niche.<br>As such, it has been **moved from the core to the [Stargate Mechanics Module](https://sgrewritten.org/mechanics)!**
 
+> [!NOTE]<br>This flag is incompatible with the `U` flag.
+
 No-Network gates are normal gates, with normal networks -- the only difference is that the network is hidden on the sign.
 
 `n` portals used rarely; sometimes in spawns, and sometimes in maze-like minigames.<br>
 By default, they are available to users with the `sg.preset.builder` node.
 
 ## T[O]ggle
+> [!NOTE]<br>This flag is incompatible with the `A`, `C`, and `E` flags (activation modifiers).
+
 `⛔ Not Yet Implemented`
+
 ## [P]rivate
+> [!NOTE]<br>This flag is incompatible with the `U` and `F` flags.
+
 Private gates are gates on your personal network that you, and only you, can see and use.<br>
 Other users will not be able to activate private gates; additionally, they will not be able to use them as their destination.
 
@@ -167,6 +206,8 @@ For example, "Gate Destroyed", "Gate Created", "Teleported", etc.
 When gates have the `Q` flag, these messages are hidden; perfect for roleplay servers!<br>
 By default, `Q` gates are available to users with the `sg.preset.builder` node.
 ## [R]andom
+> [!NOTE]<br>This flag is incompatible with the `J`, `G`, and `L` flags (selection modifiers).
+
 Random gates are similar to always-on gates, except for one key thing; they don't have a fixed (or selectable) destination.<br>
 When a user enters a random gate, the gate will choose a random gate on its network to teleport said user to.
 
@@ -191,6 +232,8 @@ By default, they are available to users with the `sg.preset.moderator` node.
 > Before the `i` protocol was developed, old versions of StarGate took a much simpler approach to interserver teleportation. The `u` flag is very antiquated, and uses a completely different sign format that is disparate to all other flags and gates in this plugin.
 
 > [!IMPORTANT]<br>Stargate works with [the Velocity proxy](https://papermc.io/software/velocity), but depends on the [BungeeBark Plugin](https://modrinth.com/plugin/bungeebark) for now.<br>(To use Stargates across a Velocity proxy, BungeeBark must first be installed).
+
+> [!NOTE]<br>This flag is incompatible with the `I` flag (scope modifiers).<br>It is also incompatible with the `N` and `P` flags.
 
 `u` portals can be made with the following sign formatting.<br>
 Note that they can not connect to any other stargate portal, with the sole exception being another `u` gate.
