@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> The rewritten version is currently in alpha; sgrewritten.org's current release is a Unified Legacy Build!<br>***Documentation for legacy builds can be found [here](https://sgrewritten.org/legacywiki!)***
+> The rewritten version is currently in alpha; sgrewritten.org's current release is a Unified Legacy Build!<br>***Documentation for legacy builds can be found [here](https://sgrewritten.org/legacywiki)!***
 
 > [!NOTE]  
 > This documentation covers the rewritten version of SG, supporting versions 1.17+.<BR>Builds for older versions may be found [here](https://sgrewritten.org/esr), but are minimally supported.
