@@ -6,7 +6,7 @@
 
 [Stargate Interfaces](https://sgrewritten.org/interfaces) is an official module that adds a variety of new ways for users and administrators to interact with Stargates.
 
-Although these features are often convenient and utile, many of the interfaces used (such as commands) break gameplay immersion and are thus contrary to the [Dinnerbone Principle](https://sgrewritten.org/philosophy).
+Although these features are often convenient and useful, many of the interfaces this module uses (such as commands) break gameplay immersion and are thus contrary to the [Dinnerbone Principle](https://sgrewritten.org/philosophy).
 
 SGI is recommended for administrators who seek to frequently change configuration-level stargate settings, from in-game, while their server is in operation. It is recommended for administrators seeking to granularily style portals in-game through SGI's integration with SGC (or seeking to provide their users with such capabilities). And it is recommended for administrators who value capability for their users over immersion.
 
