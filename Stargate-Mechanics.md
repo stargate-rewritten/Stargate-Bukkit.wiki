@@ -6,9 +6,9 @@
 
 [Stargate Mechanics](https://sgrewritten.org/mechanics) is an official module that introduces a variety of new portal types and mechanics to the game.
 
-Although these features cool, convenient, and utile, many of these portal flags and mechanics either run contrary to the [Dinnerbone Principle](https://sgrewritten.org/philosophy), or change gameplay design in ways that run counter to the core's theme/style.
+These features are cool, convenient, and useful, but many of SGM's flags and mechanics either run contrary to the [Dinnerbone Principle](https://sgrewritten.org/philosophy) or change gameplay design in ways that run counter to the core's theme/style.
 
-SGM is recommended for administrators seeking to use Stargates for use cases not accounted for in the core plugin, or as a means through which to introduce novel gameplay mechanics to users.
+As such, SGM is recommended for administrators seeking to use Stargates for use cases not accounted for in the core plugin, or as a means through which to introduce novel gameplay mechanics to users.
 
 ## Installation
 
